@@ -2,10 +2,10 @@
 
 <table>
 <tr>
-<td><img src="https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/details-cloud.jpg" alt="Title details for The Flower That Bloomed by a Cloud" width="220"></td>
-<td><img src="https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/details-spark.jpg" alt="Title details for The Spark in Your Eyes" width="220"></td>
-<td><img src="https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/details-stellar.jpg" alt="Title details for The Stellar Swordmaster" width="220"></td>
-<td><img src="https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/details-barbarian.jpg" alt="Title details for Barbarian Quest" width="220"></td>
+<td><img src="https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/details-cloud-v2.jpg" alt="Title details for The Flower That Bloomed by a Cloud" width="220"></td>
+<td><img src="https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/details-spark-v2.jpg" alt="Title details for The Spark in Your Eyes" width="220"></td>
+<td><img src="https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/details-stellar-v2.jpg" alt="Title details for The Stellar Swordmaster" width="220"></td>
+<td><img src="https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/details-barbarian-v2.jpg" alt="Title details for Barbarian Quest" width="220"></td>
 </tr>
 <tr>
 <td align="center">The Flower That Bloomed by a Cloud</td>
