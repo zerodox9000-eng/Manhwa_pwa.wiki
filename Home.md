@@ -1,5 +1,46 @@
 # Home
 
+Aeon is an open-source manhwa catalogue and feed viewer. This guide explains the app without requiring a separate introduction page.
+
+## Screens
+
+<table>
+<tr>
+<td><img src="https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/home.png" alt="Home feed" width="220"></td>
+<td><img src="https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/feeds.png" alt="Feeds page" width="220"></td>
+<td><img src="https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/search.png" alt="Search page" width="220"></td>
+</tr>
+<tr>
+<td align="center">Home</td>
+<td align="center">Feeds</td>
+<td align="center">Search</td>
+</tr>
+<tr>
+<td><img src="https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/details.png" alt="Title details page" width="220"></td>
+<td><img src="https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/settings.png" alt="Settings page" width="220"></td>
+<td><img src="https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/first-load.png" alt="First library load" width="220"></td>
+</tr>
+<tr>
+<td align="center">Title details</td>
+<td align="center">Settings</td>
+<td align="center">First library load</td>
+</tr>
+</table>
+
+## Pages
+
+- [Home](Home): feed order, swiping, position memory, and shortcuts.
+- [Feeds](Feeds): LIST, MY LIST, segments, feed creation, sharing, and exports.
+- [Logic Feed Settings](Logic-Feed-Settings): filters, sorting, statistics, and display options.
+- [MY LIST](My-List): custom title lists, ordering, adding, removing, and rearranging.
+- [Search](Search): title, alias, creator, partial, and jumbled-word search.
+- [Title Details](Title-Details): title information, descriptions, tags, links, and actions.
+- [Settings](Settings): appearance, library refresh, session restoration, and backups.
+- [Sharing and Backups](Sharing-and-Backups): links, JSON files, imports, and exports.
+- [Fan Rank](Fan-Rank): calculation, catalogue distribution, and examples.
+- [Sensitive Content](Sensitive-Content): optional BL, GL, Yaoi, Yuri, and SMUT/EROTICA settings.
+- [Project and License](Project-and-License): source repository, creator link, and MIT license.
+
 ## Feed swiping
 
 Swipe left or right across the feed area to move between Home feeds. Each feed is a separate page. Vertical scrolling inside a feed is independent from horizontal feed movement.

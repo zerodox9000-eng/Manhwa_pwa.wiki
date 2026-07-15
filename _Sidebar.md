@@ -1,6 +1,5 @@
 **Aeon**
 
-- [Start Here](Start-Here)
 - [Home](Home)
 - [Feeds](Feeds)
 - [Logic Feed Settings](Logic-Feed-Settings)

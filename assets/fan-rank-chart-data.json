@@ -1,12 +1,14 @@
 {
   "generatedAt": "2026-07-15",
-  "chartEligibleTitles": 8901,
+  "catalogueTitles": 18697,
+  "metricAvailableTitles": 13014,
+  "metricUnavailableTitles": 5683,
   "safeNormalEligibleTitles": 4483,
   "fanDistribution": [
-    0,
-    11,
-    75,
-    1005,
+    1268,
+    1301,
+    1327,
+    1308,
     1298,
     1304,
     1302,
@@ -17,43 +19,43 @@
   "popularityComparison": [
     {
       "popularityPercentile": "0-9%",
-      "averageFanRank": 25.865275652173924,
-      "titles": 115
+      "averageFanRank": 6.756801934984526,
+      "titles": 1292
     },
     {
       "popularityPercentile": "10-19%",
-      "averageFanRank": 44.406657073170706,
-      "titles": 205
+      "averageFanRank": 18.406928207109747,
+      "titles": 1294
     },
     {
       "popularityPercentile": "20-29%",
-      "averageFanRank": 56.91633301886791,
-      "titles": 424
+      "averageFanRank": 32.94261475667192,
+      "titles": 1274
     },
     {
       "popularityPercentile": "30-39%",
-      "averageFanRank": 57.461620110956986,
-      "titles": 721
+      "averageFanRank": 43.53749144587429,
+      "titles": 1321
     },
     {
       "popularityPercentile": "40-49%",
-      "averageFanRank": 56.575178957529005,
-      "titles": 1036
+      "averageFanRank": 50.91989742619239,
+      "titles": 1321
     },
     {
       "popularityPercentile": "50-59%",
-      "averageFanRank": 58.775064909390366,
-      "titles": 1214
+      "averageFanRank": 56.922974079754525,
+      "titles": 1304
     },
     {
       "popularityPercentile": "60-69%",
-      "averageFanRank": 62.5541546021841,
-      "titles": 1282
+      "averageFanRank": 62.06861826554107,
+      "titles": 1303
     },
     {
       "popularityPercentile": "70-79%",
-      "averageFanRank": 69.27599453004619,
-      "titles": 1298
+      "averageFanRank": 69.24827575057733,
+      "titles": 1299
     },
     {
       "popularityPercentile": "80-89%",
@@ -68,36 +70,20 @@
   ],
   "examples": [
     {
-      "id": 576168,
-      "title": "I'm Trying to Become the Dark Duke's Family",
-      "fanRank": 93,
-      "popularityPercentile": 48,
-      "popularity": 154,
-      "favourites": 7
-    },
-    {
-      "id": 69151,
-      "title": "3X3!",
-      "fanRank": 98,
-      "popularityPercentile": 59,
-      "popularity": 272,
-      "favourites": 20
-    },
-    {
-      "id": 56363,
-      "title": "Maru is a Puppy",
-      "fanRank": 99,
-      "popularityPercentile": 69,
-      "popularity": 476,
-      "favourites": 54
-    },
-    {
       "id": 73816,
       "title": "The Students of Illip Arts High",
       "fanRank": 99,
       "popularityPercentile": 78,
       "popularity": 825,
       "favourites": 59
+    },
+    {
+      "id": 25731,
+      "title": "Into the Depths",
+      "fanRank": 99,
+      "popularityPercentile": 77,
+      "popularity": 783,
+      "favourites": 55
     },
     {
       "id": 9382,
@@ -108,12 +94,28 @@
       "favourites": 131
     },
     {
+      "id": 588840,
+      "title": "Got Dropped into a Ghost Story, Still Gotta Work",
+      "fanRank": 100,
+      "popularityPercentile": 87,
+      "popularity": 1490,
+      "favourites": 118
+    },
+    {
       "id": 265,
       "title": "Jib-i Eopseo",
       "fanRank": 100,
       "popularityPercentile": 98,
       "popularity": 7861,
       "favourites": 1131
+    },
+    {
+      "id": 3391,
+      "title": "The Greatest Estate Developer",
+      "fanRank": 100,
+      "popularityPercentile": 100,
+      "popularity": 61448,
+      "favourites": 7172
     }
   ]
 }

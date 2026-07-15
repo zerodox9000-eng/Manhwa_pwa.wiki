@@ -23,7 +23,7 @@ The app then uses its confidence-adjusted engagement score and ranks eligible ti
 
 ## Current distribution
 
-These charts use the whole catalogue export generated on **2026-07-15**. They include 8,901 titles with popularity, favourites, Fan Rank, and popularity percentile values. The catalogue can change, so the distribution can change after a library update.
+These charts use the full catalogue export generated on **2026-07-15**. The catalogue contains 18,697 titles. Fan Rank and popularity percentile values are available for 13,014 titles; the distribution also shows the 5,683 titles where those values are unavailable. The catalogue can change after a library update.
 
 ![Fan Rank distribution across the whole catalogue](https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/fan-rank-distribution.svg)
 
@@ -31,17 +31,14 @@ These charts use the whole catalogue export generated on **2026-07-15**. They in
 
 ![Fan Rank and popularity comparison](https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/fan-rank-popularity-comparison.svg)
 
-*Average Fan Rank by popularity percentile band. This is a catalogue summary, not a prediction for an individual title.*
+*Average Fan Rank by popularity percentile band for titles with both percentile values. This is a catalogue summary, not a prediction for an individual title.*
 
 ## Examples from the current catalogue
 
-The examples below are safe normal-catalogue entries. They are AniList-mapped, have no BL, GL, Yaoi, Yuri, Smut, or Hentai tag family, and all have a Fan Rank of at least 90%. They are spread across different popularity percentile bands.
+The examples below are selected normal-catalogue entries. Each has a Fan Rank of at least 90% and a popularity percentile of at least 70%. They are spread across different popularity percentile bands. The charts above use the full catalogue and are not limited to these examples.
 
 | Title | Fan Rank | Popularity percentile | Popularity | Favourites |
 | --- | ---: | ---: | ---: | ---: |
-| I'm Trying to Become the Dark Duke's Family | 93% | 48% | 154 | 7 |
-| 3X3! | 98% | 59% | 272 | 20 |
-| Maru is a Puppy | 99% | 69% | 476 | 54 |
 | The Students of Illip Arts High | 99% | 78% | 825 | 59 |
 | Phantom Whispers | 100% | 87% | 1,580 | 131 |
 | Jib-i Eopseo | 100% | 98% | 7,861 | 1,131 |
