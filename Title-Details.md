@@ -1,19 +1,8 @@
 # Title Details
 
-<table>
-<tr>
-<td><img src="https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/details-cloud-v2.jpg" alt="Title details for The Flower That Bloomed by a Cloud" width="220"></td>
-<td><img src="https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/details-spark-v2.jpg" alt="Title details for The Spark in Your Eyes" width="220"></td>
-<td><img src="https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/details-stellar-v2.jpg" alt="Title details for The Stellar Swordmaster" width="220"></td>
-<td><img src="https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/details-barbarian-v2.jpg" alt="Title details for Barbarian Quest" width="220"></td>
-</tr>
-<tr>
-<td align="center">The Flower That Bloomed by a Cloud</td>
-<td align="center">The Spark in Your Eyes</td>
-<td align="center">The Stellar Swordmaster</td>
-<td align="center">Barbarian Quest</td>
-</tr>
-</table>
+<img src="https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/title-details-grid-v3.jpg" alt="Equal-size title detail screens for The Flower That Bloomed by a Cloud, The Spark in Your Eyes, The Stellar Swordmaster, and Barbarian Quest" width="600">
+
+The Flower That Bloomed by a Cloud, The Spark in Your Eyes, The Stellar Swordmaster, and Barbarian Quest.
 
 ## Information shown
 
