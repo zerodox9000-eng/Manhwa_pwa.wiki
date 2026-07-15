@@ -43,18 +43,18 @@ The examples below are selected normal-catalogue entries. Each has a Fan Rank of
 
 | Title | Fan Rank | Popularity percentile | Popularity | Favourites |
 | --- | ---: | ---: | ---: | ---: |
-| The Students of Illip Arts High | 99% | 78% | 825 | 59 |
-| Into the Depths | 99% | 77% | 783 | 55 |
-| Guardians of the Lamb | 99% | 78% | 797 | 54 |
-| Footsteps in the Snow | 99% | 78% | 806 | 48 |
-| Phantom Whispers | 100% | 87% | 1,580 | 131 |
-| Got Dropped into a Ghost Story, Still Gotta Work | 100% | 87% | 1,490 | 118 |
-| Moon You | 99% | 83% | 1,160 | 63 |
-| Star Ginseng Store | 98% | 88% | 1,734 | 89 |
-| The Greatest Estate Developer | 100% | 100% | 61,448 | 7,172 |
-| Solo Leveling | 100% | 100% | 276,686 | 31,317 |
-| After School Lessons for Unripe Apples | 100% | 98% | 9,002 | 1,037 |
-| Omniscient Reader | 100% | 100% | 125,752 | 12,987 |
+| A Life for a Lie | 92% | 72% | 556 | 17 |
+| I'm a Mom | 97% | 79% | 873 | 38 |
+| Knife in Her Heart | 92% | 83% | 1,139 | 34 |
+| Supsogui Dam | 98% | 86% | 1,453 | 65 |
+| Demon King of the Royal Class | 91% | 98% | 11,352 | 320 |
+| How to Win My Husband Over | 100% | 99% | 19,124 | 1,379 |
+| To Drown In You | 93% | 82% | 1,052 | 33 |
+| The Return of the Disaster-Class Hero | 96% | 100% | 36,248 | 1,339 |
+| My Beloved Oppressor | 96% | 92% | 2,671 | 102 |
+| Spirit Fingers | 100% | 96% | 5,190 | 529 |
+| Juvenile Offender | 90% | 94% | 3,945 | 110 |
+| Hell is Other People | 94% | 90% | 2,126 | 70 |
 
 The values above are a snapshot. They are not permanent ratings and can move when the catalogue or AniList statistics change.
 

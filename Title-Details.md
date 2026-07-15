@@ -1,8 +1,19 @@
 # Title Details
 
-<img src="https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/details.png" alt="Title details page" width="220">
-
-*Title details page.*
+<table>
+<tr>
+<td><img src="https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/details-cloud.jpg" alt="Title details for The Flower That Bloomed by a Cloud" width="220"></td>
+<td><img src="https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/details-spark.jpg" alt="Title details for The Spark in Your Eyes" width="220"></td>
+<td><img src="https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/details-stellar.jpg" alt="Title details for The Stellar Swordmaster" width="220"></td>
+<td><img src="https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/details-barbarian.jpg" alt="Title details for Barbarian Quest" width="220"></td>
+</tr>
+<tr>
+<td align="center">The Flower That Bloomed by a Cloud</td>
+<td align="center">The Spark in Your Eyes</td>
+<td align="center">The Stellar Swordmaster</td>
+<td align="center">Barbarian Quest</td>
+</tr>
+</table>
 
 ## Information shown
 

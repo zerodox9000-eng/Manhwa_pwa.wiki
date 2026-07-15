@@ -1,6 +1,6 @@
 # Settings
 
-<img src="https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/settings.png" alt="Settings page" width="220">
+<img src="https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/settings.jpg" alt="Settings page" width="220">
 
 *Settings page.*
 

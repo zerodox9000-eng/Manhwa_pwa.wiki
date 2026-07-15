@@ -6,20 +6,18 @@ Aeon is an open-source manhwa catalogue and feed viewer. This guide explains the
 
 <table>
 <tr>
-<td><img src="https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/home.png" alt="Home feed" width="220"></td>
-<td><img src="https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/feeds.png" alt="Feeds page" width="220"></td>
+<td><img src="https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/home.jpg" alt="Home feed" width="220"></td>
+<td><img src="https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/feeds-discover.jpg" alt="Feeds page with Discover expanded" width="220"></td>
 </tr>
 <tr>
 <td align="center">Home</td>
-<td align="center">Feeds</td>
+<td align="center">Feeds with Discover expanded</td>
 </tr>
 <tr>
-<td><img src="https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/details.png" alt="Title details page" width="220"></td>
-<td><img src="https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/settings.png" alt="Settings page" width="220"></td>
+<td><img src="https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/details-cloud.jpg" alt="Title details page" width="220"></td>
 </tr>
 <tr>
 <td align="center">Title details</td>
-<td align="center">Settings</td>
 </tr>
 <tr>
 <td><img src="https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/first-load.png" alt="First library load" width="220"></td>

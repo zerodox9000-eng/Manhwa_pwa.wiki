@@ -9,23 +9,39 @@
   "safeNormalEligibleTitles": 4483,
   "popularityDistribution": [
     {
-      "label": "0-9",
+      "label": "0-10",
       "titles": 716
     },
     {
-      "label": "10-99",
-      "titles": 4463
+      "label": "10-25",
+      "titles": 1460
     },
     {
-      "label": "100-999",
-      "titles": 5384
+      "label": "25-50",
+      "titles": 1463
     },
     {
-      "label": "1K-9.9K",
+      "label": "50-100",
+      "titles": 1540
+    },
+    {
+      "label": "100-250",
+      "titles": 2222
+    },
+    {
+      "label": "250-500",
+      "titles": 1689
+    },
+    {
+      "label": "500-1K",
+      "titles": 1473
+    },
+    {
+      "label": "1K-10K",
       "titles": 2197
     },
     {
-      "label": "10K-99.9K",
+      "label": "10K-100K",
       "titles": 250
     },
     {
@@ -35,19 +51,35 @@
   ],
   "favouritesDistribution": [
     {
-      "label": "0-9",
+      "label": "0-10",
       "titles": 5263
     },
     {
-      "label": "10-99",
-      "titles": 2872
+      "label": "10-25",
+      "titles": 1540
     },
     {
-      "label": "100-999",
-      "titles": 702
+      "label": "25-50",
+      "titles": 809
     },
     {
-      "label": "1K-9.9K",
+      "label": "50-100",
+      "titles": 523
+    },
+    {
+      "label": "100-250",
+      "titles": 429
+    },
+    {
+      "label": "250-500",
+      "titles": 184
+    },
+    {
+      "label": "500-1K",
+      "titles": 89
+    },
+    {
+      "label": "1K-10K",
       "titles": 62
     },
     {
@@ -57,146 +89,142 @@
   ],
   "fanPercentDistribution": [
     {
-      "label": "<1%",
+      "label": "0-1%",
       "titles": 1586
     },
     {
-      "label": "1-4%",
-      "titles": 6814
+      "label": "1%",
+      "titles": 3354
     },
     {
-      "label": "5-9%",
+      "label": "2%",
+      "titles": 2191
+    },
+    {
+      "label": "3%",
+      "titles": 888
+    },
+    {
+      "label": "4%",
+      "titles": 381
+    },
+    {
+      "label": "5-10%",
       "titles": 411
     },
     {
-      "label": "10-24%",
-      "titles": 77
-    },
-    {
-      "label": "25-49%",
-      "titles": 6
-    },
-    {
-      "label": "50-74%",
-      "titles": 5
-    },
-    {
-      "label": "75-99%",
-      "titles": 0
-    },
-    {
-      "label": "100%+",
-      "titles": 2
+      "label": "10%+",
+      "titles": 90
     }
   ],
   "examples": [
     {
-      "id": 73816,
-      "title": "The Students of Illip Arts High",
-      "fanRank": 99,
-      "popularityPercentile": 78,
-      "fanPercent": 7.2,
-      "popularity": 825,
-      "favourites": 59
+      "id": 356461,
+      "title": "A Life for a Lie",
+      "fanRank": 92,
+      "popularityPercentile": 72,
+      "fanPercent": 3.1,
+      "popularity": 556,
+      "favourites": 17
     },
     {
-      "id": 25731,
-      "title": "Into the Depths",
-      "fanRank": 99,
-      "popularityPercentile": 77,
-      "fanPercent": 7,
-      "popularity": 783,
-      "favourites": 55
+      "id": 64113,
+      "title": "I’m a Mom",
+      "fanRank": 97,
+      "popularityPercentile": 79,
+      "fanPercent": 4.4,
+      "popularity": 873,
+      "favourites": 38
     },
     {
-      "id": 43531,
-      "title": "Guardians of the Lamb",
-      "fanRank": 99,
-      "popularityPercentile": 78,
-      "fanPercent": 6.8,
-      "popularity": 797,
-      "favourites": 54
-    },
-    {
-      "id": 312,
-      "title": "Footsteps in the Snow",
-      "fanRank": 99,
-      "popularityPercentile": 78,
-      "fanPercent": 6,
-      "popularity": 806,
-      "favourites": 48
-    },
-    {
-      "id": 9382,
-      "title": "Phantom Whispers",
-      "fanRank": 100,
-      "popularityPercentile": 87,
-      "fanPercent": 8.3,
-      "popularity": 1580,
-      "favourites": 131
-    },
-    {
-      "id": 588840,
-      "title": "Got Dropped into a Ghost Story, Still Gotta Work",
-      "fanRank": 100,
-      "popularityPercentile": 87,
-      "fanPercent": 7.9,
-      "popularity": 1490,
-      "favourites": 118
-    },
-    {
-      "id": 36048,
-      "title": "Moon You",
-      "fanRank": 99,
+      "id": 35600,
+      "title": "Knife in Her Heart",
+      "fanRank": 92,
       "popularityPercentile": 83,
-      "fanPercent": 5.4,
-      "popularity": 1160,
-      "favourites": 63
+      "fanPercent": 3,
+      "popularity": 1139,
+      "favourites": 34
     },
     {
-      "id": 77823,
-      "title": "Star Ginseng Store",
+      "id": 1314,
+      "title": "Supsogui Dam",
       "fanRank": 98,
-      "popularityPercentile": 88,
-      "fanPercent": 5.1,
-      "popularity": 1734,
-      "favourites": 89
+      "popularityPercentile": 86,
+      "fanPercent": 4.5,
+      "popularity": 1453,
+      "favourites": 65
     },
     {
-      "id": 3391,
-      "title": "The Greatest Estate Developer",
-      "fanRank": 100,
-      "popularityPercentile": 100,
-      "fanPercent": 11.7,
-      "popularity": 61448,
-      "favourites": 7172
-    },
-    {
-      "id": 3397,
-      "title": "Solo Leveling",
-      "fanRank": 100,
-      "popularityPercentile": 100,
-      "fanPercent": 11.3,
-      "popularity": 276686,
-      "favourites": 31317
-    },
-    {
-      "id": 2366,
-      "title": "After School Lessons for Unripe Apples",
-      "fanRank": 100,
+      "id": 1254,
+      "title": "Demon King of the Royal Class",
+      "fanRank": 91,
       "popularityPercentile": 98,
-      "fanPercent": 11.5,
-      "popularity": 9002,
-      "favourites": 1037
+      "fanPercent": 2.8,
+      "popularity": 11352,
+      "favourites": 320
     },
     {
-      "id": 2060,
-      "title": "Omniscient Reader",
+      "id": 5346,
+      "title": "How to Win My Husband Over",
       "fanRank": 100,
+      "popularityPercentile": 99,
+      "fanPercent": 7.2,
+      "popularity": 19124,
+      "favourites": 1379
+    },
+    {
+      "id": 9705,
+      "title": "To Drown In You",
+      "fanRank": 93,
+      "popularityPercentile": 82,
+      "fanPercent": 3.1,
+      "popularity": 1052,
+      "favourites": 33
+    },
+    {
+      "id": 1432,
+      "title": "The Return of the Disaster-Class Hero",
+      "fanRank": 96,
       "popularityPercentile": 100,
-      "fanPercent": 10.3,
-      "popularity": 125752,
-      "favourites": 12987
+      "fanPercent": 3.7,
+      "popularity": 36248,
+      "favourites": 1339
+    },
+    {
+      "id": 3029,
+      "title": "My Beloved Oppressor",
+      "fanRank": 96,
+      "popularityPercentile": 92,
+      "fanPercent": 3.8,
+      "popularity": 2671,
+      "favourites": 102
+    },
+    {
+      "id": 23934,
+      "title": "Spirit Fingers",
+      "fanRank": 100,
+      "popularityPercentile": 96,
+      "fanPercent": 10.2,
+      "popularity": 5190,
+      "favourites": 529
+    },
+    {
+      "id": 6456,
+      "title": "Juvenile Offender",
+      "fanRank": 90,
+      "popularityPercentile": 94,
+      "fanPercent": 2.8,
+      "popularity": 3945,
+      "favourites": 110
+    },
+    {
+      "id": 37320,
+      "title": "Hell is Other People",
+      "fanRank": 94,
+      "popularityPercentile": 90,
+      "fanPercent": 3.3,
+      "popularity": 2126,
+      "favourites": 70
     }
   ]
 }

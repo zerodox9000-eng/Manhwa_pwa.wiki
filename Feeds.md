@@ -1,6 +1,6 @@
 # Feeds
 
-<img src="https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/feeds.png" alt="Feeds page with LIST selected" width="220">
+<img src="https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/feeds-discover.jpg" alt="Feeds page with Discover expanded" width="220">
 
 *Feeds page with LIST selected.*
 
