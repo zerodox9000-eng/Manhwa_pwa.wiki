@@ -1,6 +1,6 @@
 # Feeds
 
-![Feeds page with LIST selected](assets/feeds.png)
+![Feeds page with LIST selected](https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/feeds.png)
 
 *Feeds page with LIST selected.*
 

@@ -1,71 +1,112 @@
 {
-  "generatedAt": "2026-06-18",
-  "normalEligibleTitles": 5106,
+  "generatedAt": "2026-07-15",
+  "chartEligibleTitles": 8901,
+  "safeNormalEligibleTitles": 4483,
   "fanDistribution": [
     0,
-    9,
-    35,
-    508,
-    743,
-    749,
-    789,
-    786,
-    765,
-    722
+    11,
+    75,
+    1005,
+    1298,
+    1304,
+    1302,
+    1301,
+    1303,
+    1302
   ],
   "popularityComparison": [
     {
       "popularityPercentile": "0-9%",
-      "averageFanRank": 24.079035849056606,
-      "titles": 53
+      "averageFanRank": 25.865275652173924,
+      "titles": 115
     },
     {
       "popularityPercentile": "10-19%",
-      "averageFanRank": 45.270463106796086,
-      "titles": 103
+      "averageFanRank": 44.406657073170706,
+      "titles": 205
     },
     {
       "popularityPercentile": "20-29%",
-      "averageFanRank": 57.82838512820513,
-      "titles": 195
+      "averageFanRank": 56.91633301886791,
+      "titles": 424
     },
     {
       "popularityPercentile": "30-39%",
-      "averageFanRank": 58.501311956521704,
-      "titles": 368
+      "averageFanRank": 57.461620110956986,
+      "titles": 721
     },
     {
       "popularityPercentile": "40-49%",
-      "averageFanRank": 58.50845509433959,
-      "titles": 530
+      "averageFanRank": 56.575178957529005,
+      "titles": 1036
     },
     {
       "popularityPercentile": "50-59%",
-      "averageFanRank": 59.44930889235567,
-      "titles": 641
+      "averageFanRank": 58.775064909390366,
+      "titles": 1214
     },
     {
       "popularityPercentile": "60-69%",
-      "averageFanRank": 62.02336657223787,
-      "titles": 706
+      "averageFanRank": 62.5541546021841,
+      "titles": 1282
     },
     {
       "popularityPercentile": "70-79%",
-      "averageFanRank": 66.24151723163841,
-      "titles": 708
+      "averageFanRank": 69.27599453004619,
+      "titles": 1298
     },
     {
       "popularityPercentile": "80-89%",
-      "averageFanRank": 70.0377179292929,
-      "titles": 792
+      "averageFanRank": 74.73735943251528,
+      "titles": 1304
     },
     {
       "popularityPercentile": "90-100%",
-      "averageFanRank": 82.92052316831682,
-      "titles": 1010
+      "averageFanRank": 84.44693156682031,
+      "titles": 1302
     }
   ],
   "examples": [
+    {
+      "id": 576168,
+      "title": "I'm Trying to Become the Dark Duke's Family",
+      "fanRank": 93,
+      "popularityPercentile": 48,
+      "popularity": 154,
+      "favourites": 7
+    },
+    {
+      "id": 69151,
+      "title": "3X3!",
+      "fanRank": 98,
+      "popularityPercentile": 59,
+      "popularity": 272,
+      "favourites": 20
+    },
+    {
+      "id": 56363,
+      "title": "Maru is a Puppy",
+      "fanRank": 99,
+      "popularityPercentile": 69,
+      "popularity": 476,
+      "favourites": 54
+    },
+    {
+      "id": 73816,
+      "title": "The Students of Illip Arts High",
+      "fanRank": 99,
+      "popularityPercentile": 78,
+      "popularity": 825,
+      "favourites": 59
+    },
+    {
+      "id": 9382,
+      "title": "Phantom Whispers",
+      "fanRank": 100,
+      "popularityPercentile": 87,
+      "popularity": 1580,
+      "favourites": 131
+    },
     {
       "id": 265,
       "title": "Jib-i Eopseo",
@@ -73,62 +114,6 @@
       "popularityPercentile": 98,
       "popularity": 7861,
       "favourites": 1131
-    },
-    {
-      "id": 3391,
-      "title": "The Greatest Estate Developer",
-      "fanRank": 100,
-      "popularityPercentile": 100,
-      "popularity": 61448,
-      "favourites": 7172
-    },
-    {
-      "id": 3397,
-      "title": "Solo Leveling",
-      "fanRank": 100,
-      "popularityPercentile": 100,
-      "popularity": 276686,
-      "favourites": 31317
-    },
-    {
-      "id": 2366,
-      "title": "After School Lessons for Unripe Apples",
-      "fanRank": 100,
-      "popularityPercentile": 98,
-      "popularity": 9002,
-      "favourites": 1037
-    },
-    {
-      "id": 2060,
-      "title": "Omniscient Reader",
-      "fanRank": 100,
-      "popularityPercentile": 100,
-      "popularity": 125752,
-      "favourites": 12987
-    },
-    {
-      "id": 23934,
-      "title": "Spirit Fingers",
-      "fanRank": 100,
-      "popularityPercentile": 96,
-      "popularity": 5190,
-      "favourites": 529
-    },
-    {
-      "id": 2871,
-      "title": "Who Made Me a Princess",
-      "fanRank": 100,
-      "popularityPercentile": 100,
-      "popularity": 38516,
-      "favourites": 3831
-    },
-    {
-      "id": 2442,
-      "title": "I Love Amy",
-      "fanRank": 100,
-      "popularityPercentile": 98,
-      "popularity": 10026,
-      "favourites": 973
     }
   ]
 }

@@ -23,30 +23,28 @@ The app then uses its confidence-adjusted engagement score and ranks eligible ti
 
 ## Current distribution
 
-These charts use the frontend catalogue export generated on **2026-06-18**. They include 5,106 `safe` AniList-mapped titles with popularity, favourites, Fan Rank, and popularity percentile values. The catalogue can change, so the distribution can change after a library update.
+These charts use the whole catalogue export generated on **2026-07-15**. They include 8,901 titles with popularity, favourites, Fan Rank, and popularity percentile values. The catalogue can change, so the distribution can change after a library update.
 
-![Fan Rank distribution across the normal catalogue](assets/fan-rank-distribution.svg)
+![Fan Rank distribution across the whole catalogue](https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/fan-rank-distribution.svg)
 
 *Fan Rank distribution by percentile band.*
 
-![Fan Rank and popularity comparison](assets/fan-rank-popularity-comparison.svg)
+![Fan Rank and popularity comparison](https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/fan-rank-popularity-comparison.svg)
 
 *Average Fan Rank by popularity percentile band. This is a catalogue summary, not a prediction for an individual title.*
 
 ## Examples from the current catalogue
 
-The examples below are safe normal-catalogue entries and all have a Fan Rank of at least 90% in the export used for the charts.
+The examples below are safe normal-catalogue entries. They are AniList-mapped, have no BL, GL, Yaoi, Yuri, Smut, or Hentai tag family, and all have a Fan Rank of at least 90%. They are spread across different popularity percentile bands.
 
 | Title | Fan Rank | Popularity percentile | Popularity | Favourites |
 | --- | ---: | ---: | ---: | ---: |
-| On the Way to Meet Mom | 99.8% | 98.1% | 10,134 | 820 |
-| The Greatest Estate Developer | 100.0% | 100.0% | 61,448 | 7,172 |
-| Solo Leveling | 100.0% | 100.0% | 276,686 | 31,317 |
-| After School Lessons for Unripe Apples | 100.0% | 97.8% | 9,002 | 1,037 |
-| Omniscient Reader | 100.0% | 100.0% | 125,752 | 12,987 |
-| Who Made Me a Princess | 99.9% | 99.8% | 38,516 | 3,831 |
-| The Hunter's Gonna Lay Low | 99.8% | 95.7% | 4,899 | 384 |
-| Got Dropped into a Ghost Story, Still Gotta Work | 99.7% | 86.5% | 1,490 | 118 |
+| I'm Trying to Become the Dark Duke's Family | 93% | 48% | 154 | 7 |
+| 3X3! | 98% | 59% | 272 | 20 |
+| Maru is a Puppy | 99% | 69% | 476 | 54 |
+| The Students of Illip Arts High | 99% | 78% | 825 | 59 |
+| Phantom Whispers | 100% | 87% | 1,580 | 131 |
+| Jib-i Eopseo | 100% | 98% | 7,861 | 1,131 |
 
 The values above are a snapshot. They are not permanent ratings and can move when the catalogue or AniList statistics change.
 

@@ -1,6 +1,6 @@
 # Settings
 
-![Settings page](assets/settings.png)
+![Settings page](https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/settings.png)
 
 *Settings page.*
 

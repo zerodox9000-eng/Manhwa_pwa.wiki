@@ -33,6 +33,10 @@ Sensitive-content options are available in Settings. They are optional and are e
 
 ## Screenshots
 
-![Home feed with a header and title grid](assets/home.png)
+![First library load progress screen](https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/first-load.png)
+
+*The first library load shows an active progress state while the catalogue is saved.*
+
+![Home feed with a header and title grid](https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/home.png)
 
 *Home with a feed open.*

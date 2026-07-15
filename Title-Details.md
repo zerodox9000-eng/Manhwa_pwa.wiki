@@ -1,6 +1,6 @@
 # Title Details
 
-![Title details page](assets/details.png)
+![Title details page](https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/details.png)
 
 *Title details page.*
 

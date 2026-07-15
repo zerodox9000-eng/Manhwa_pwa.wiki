@@ -1,6 +1,6 @@
 # Search
 
-![Search page with recent titles](assets/search.png)
+![Search page with recent titles](https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/search.png)
 
 *Search page with recent titles.*
 
