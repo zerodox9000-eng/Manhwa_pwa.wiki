@@ -4,12 +4,16 @@ Aeon is an open-source manhwa catalogue and feed viewer. This guide explains the
 
 ## Screens
 
-<img src="https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/home-grid-v3.jpg" alt="Home, Feeds, title details, and first library load screens" width="600">
+<table><tr>
+<td><img src="https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/home-iqoo-v4.jpg" alt="Aeon Home screen with feed cards" width="100%"></td>
+<td><img src="https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/feeds-discover-iqoo-v4.jpg" alt="Aeon Feeds screen with Discover expanded" width="100%"></td>
+</tr></table>
 
-Home, Feeds with Discover expanded, title details, and the first library load.
+Home and Feeds with Discover expanded. Both images use the same 393 x 874 mobile frame. The first library load is documented separately so it is not mixed with the Home screen.
 
 ## Pages
 
+- [First Library Load](Start-Here): what the initial local catalogue load looks like.
 - [Home](Home): feed order, swiping, position memory, and shortcuts.
 - [Feeds](Feeds): LIST, MY LIST, segments, feed creation, sharing, and exports.
 - [Logic Feed Settings](Logic-Feed-Settings): filters, sorting, statistics, and display options.
