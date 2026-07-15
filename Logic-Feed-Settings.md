@@ -37,3 +37,9 @@ Examples include sorting by Fan Rank, popularity percentile, chapters, year, lat
 ## Saving
 
 Save keeps the feed rules. Cancel leaves the saved feed unchanged. Reset controls are not part of the compact default-feed editor. Advanced logic options are available when editing a regular logic feed.
+
+---
+
+## Guide navigation
+
+[Home](Home) | [Feeds](Feeds) | [Logic Feed Settings](Logic-Feed-Settings) | [MY LIST](My-List) | [Search](Search) | [Title Details](Title-Details) | [Settings](Settings) | [Sharing and Backups](Sharing-and-Backups) | [Fan Rank](Fan-Rank) | [Sensitive Content](Sensitive-Content) | [Project and License](Project-and-License)

@@ -8,22 +8,26 @@ Aeon is an open-source manhwa catalogue and feed viewer. This guide explains the
 <tr>
 <td><img src="https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/home.png" alt="Home feed" width="220"></td>
 <td><img src="https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/feeds.png" alt="Feeds page" width="220"></td>
-<td><img src="https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/search.png" alt="Search page" width="220"></td>
 </tr>
 <tr>
 <td align="center">Home</td>
 <td align="center">Feeds</td>
-<td align="center">Search</td>
 </tr>
 <tr>
 <td><img src="https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/details.png" alt="Title details page" width="220"></td>
 <td><img src="https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/settings.png" alt="Settings page" width="220"></td>
-<td><img src="https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/first-load.png" alt="First library load" width="220"></td>
 </tr>
 <tr>
 <td align="center">Title details</td>
 <td align="center">Settings</td>
+</tr>
+<tr>
+<td><img src="https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/first-load.png" alt="First library load" width="220"></td>
+<td></td>
+</tr>
+<tr>
 <td align="center">First library load</td>
+<td></td>
 </tr>
 </table>
 
@@ -68,3 +72,9 @@ The title shortcut and the header-card shortcut are separate. Tapping a cover op
 ## Inline feed search
 
 The header-card shortcut adds a search field below the feed header. Results stay inside the current feed and keep their original feed rank number. Clear the field to show the full feed again.
+
+---
+
+## Guide navigation
+
+[Home](Home) | [Feeds](Feeds) | [Logic Feed Settings](Logic-Feed-Settings) | [MY LIST](My-List) | [Search](Search) | [Title Details](Title-Details) | [Settings](Settings) | [Sharing and Backups](Sharing-and-Backups) | [Fan Rank](Fan-Rank) | [Sensitive Content](Sensitive-Content) | [Project and License](Project-and-License)

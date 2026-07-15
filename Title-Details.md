@@ -1,6 +1,6 @@
 # Title Details
 
-![Title details page](https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/details.png)
+<img src="https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/details.png" alt="Title details page" width="220">
 
 *Title details page.*
 
@@ -28,3 +28,9 @@ Source links open the matching source page. The available links depend on the ca
 ## Returning to a feed
 
 Back closes the details view and returns to the previous page. When the title was opened from Home or a feed, the feed and its saved vertical position are retained when session data is available.
+
+---
+
+## Guide navigation
+
+[Home](Home) | [Feeds](Feeds) | [Logic Feed Settings](Logic-Feed-Settings) | [MY LIST](My-List) | [Search](Search) | [Title Details](Title-Details) | [Settings](Settings) | [Sharing and Backups](Sharing-and-Backups) | [Fan Rank](Fan-Rank) | [Sensitive Content](Sensitive-Content) | [Project and License](Project-and-License)

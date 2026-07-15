@@ -1,6 +1,6 @@
 # Feeds
 
-![Feeds page with LIST selected](https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/feeds.png)
+<img src="https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/feeds.png" alt="Feeds page with LIST selected" width="220">
 
 *Feeds page with LIST selected.*
 
@@ -41,3 +41,9 @@ When Feeds is in edit mode, drag LIST and MY LIST to choose which library comes 
 Use a feed's share action to create a link or a JSON export. A link is useful for one feed when its contents fit in the URL. JSON is better for a large feed or for keeping a local copy.
 
 See [Sharing and Backups](Sharing-and-Backups) for import behavior.
+
+---
+
+## Guide navigation
+
+[Home](Home) | [Feeds](Feeds) | [Logic Feed Settings](Logic-Feed-Settings) | [MY LIST](My-List) | [Search](Search) | [Title Details](Title-Details) | [Settings](Settings) | [Sharing and Backups](Sharing-and-Backups) | [Fan Rank](Fan-Rank) | [Sensitive Content](Sensitive-Content) | [Project and License](Project-and-License)

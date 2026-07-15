@@ -1,9 +1,5 @@
 # Search
 
-![Search page with recent titles](https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/search.png)
-
-*Search page with recent titles.*
-
 ## Search fields
 
 The global search checks the main title, stored aliases, native and romanized titles, creator names, and other catalogue title fields.
@@ -30,3 +26,9 @@ Hold a title cover to enter selection mode. Tap covers to select or clear them. 
 The browser context menu is suppressed after a valid long press so selection mode can be used on a cover.
 
 Search sensitivity options are described on [Sensitive Content](Sensitive-Content).
+
+---
+
+## Guide navigation
+
+[Home](Home) | [Feeds](Feeds) | [Logic Feed Settings](Logic-Feed-Settings) | [MY LIST](My-List) | [Search](Search) | [Title Details](Title-Details) | [Settings](Settings) | [Sharing and Backups](Sharing-and-Backups) | [Fan Rank](Fan-Rank) | [Sensitive Content](Sensitive-Content) | [Project and License](Project-and-License)

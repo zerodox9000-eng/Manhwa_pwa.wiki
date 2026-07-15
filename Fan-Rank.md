@@ -23,28 +23,47 @@ The app then uses its confidence-adjusted engagement score and ranks eligible ti
 
 ## Current distribution
 
-These charts use the full catalogue export generated on **2026-07-15**. The catalogue contains 18,697 titles. Fan Rank and popularity percentile values are available for 13,014 titles; the distribution also shows the 5,683 titles where those values are unavailable. The catalogue can change after a library update.
+These charts use the full catalogue export generated on **2026-07-15**. The catalogue contains 18,697 titles. The charts use every catalogue title with the relevant value available, without filtering to a safe-title subset and without adding an N/A bar. The current coverage is 13,012 titles with popularity, 8,901 with favourites, and 8,901 with both values needed for Fan%. The catalogue and these counts can change after a library update.
 
-![Fan Rank distribution across the whole catalogue](https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/fan-rank-distribution.svg)
+![Popularity distribution across the full catalogue](https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/popularity-distribution.svg)
 
-*Fan Rank distribution by percentile band.*
+*Popularity distribution by value band. The bands are widened because popularity is unevenly distributed.*
 
-![Fan Rank and popularity comparison](https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/fan-rank-popularity-comparison.svg)
+![Favourites distribution across the full catalogue](https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/favourites-distribution.svg)
 
-*Average Fan Rank by popularity percentile band for titles with both percentile values. This is a catalogue summary, not a prediction for an individual title.*
+*Favourites distribution by value band.*
+
+![Fan% distribution across the full catalogue](https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/fan-percent-distribution.svg)
+
+*Fan% distribution, where Fan% is favourites divided by popularity.*
 
 ## Examples from the current catalogue
 
-The examples below are selected normal-catalogue entries. Each has a Fan Rank of at least 90% and a popularity percentile of at least 70%. They are spread across different popularity percentile bands. The charts above use the full catalogue and are not limited to these examples.
+The examples below are selected normal-catalogue entries. Each has a Fan Rank of at least 90% and a popularity percentile above 70%. They are spread across different popularity percentile bands. The charts above use the full catalogue and are not limited to these examples.
 
 | Title | Fan Rank | Popularity percentile | Popularity | Favourites |
 | --- | ---: | ---: | ---: | ---: |
 | The Students of Illip Arts High | 99% | 78% | 825 | 59 |
+| Into the Depths | 99% | 77% | 783 | 55 |
+| Guardians of the Lamb | 99% | 78% | 797 | 54 |
+| Footsteps in the Snow | 99% | 78% | 806 | 48 |
 | Phantom Whispers | 100% | 87% | 1,580 | 131 |
-| Jib-i Eopseo | 100% | 98% | 7,861 | 1,131 |
+| Got Dropped into a Ghost Story, Still Gotta Work | 100% | 87% | 1,490 | 118 |
+| Moon You | 99% | 83% | 1,160 | 63 |
+| Star Ginseng Store | 98% | 88% | 1,734 | 89 |
+| The Greatest Estate Developer | 100% | 100% | 61,448 | 7,172 |
+| Solo Leveling | 100% | 100% | 276,686 | 31,317 |
+| After School Lessons for Unripe Apples | 100% | 98% | 9,002 | 1,037 |
+| Omniscient Reader | 100% | 100% | 125,752 | 12,987 |
 
 The values above are a snapshot. They are not permanent ratings and can move when the catalogue or AniList statistics change.
 
 ## Formula notes
 
 The raw ratio, percentile meanings, and underrated-score relationship above are the parts exposed by the app's data and code. The app also applies confidence handling before publishing Fan Rank because small audiences can make a raw ratio unstable. The exact confidence implementation is kept in the app and backend code rather than reduced to a misleading one-line formula.
+
+---
+
+## Guide navigation
+
+[Home](Home) | [Feeds](Feeds) | [Logic Feed Settings](Logic-Feed-Settings) | [MY LIST](My-List) | [Search](Search) | [Title Details](Title-Details) | [Settings](Settings) | [Sharing and Backups](Sharing-and-Backups) | [Fan Rank](Fan-Rank) | [Sensitive Content](Sensitive-Content) | [Project and License](Project-and-License)

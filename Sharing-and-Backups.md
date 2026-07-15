@@ -27,3 +27,9 @@ If a custom feed contains a catalogue ID that is not currently available, that m
 ## Links and files
 
 Links are convenient for small shared items. JSON files are the reliable choice for larger feeds, segments, or complete backups. The app uses the browser's share and copy actions when available.
+
+---
+
+## Guide navigation
+
+[Home](Home) | [Feeds](Feeds) | [Logic Feed Settings](Logic-Feed-Settings) | [MY LIST](My-List) | [Search](Search) | [Title Details](Title-Details) | [Settings](Settings) | [Sharing and Backups](Sharing-and-Backups) | [Fan Rank](Fan-Rank) | [Sensitive Content](Sensitive-Content) | [Project and License](Project-and-License)

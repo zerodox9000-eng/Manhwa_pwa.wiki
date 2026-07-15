@@ -1,6 +1,6 @@
 # Settings
 
-![Settings page](https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/settings.png)
+<img src="https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/settings.png" alt="Settings page" width="220">
 
 *Settings page.*
 
@@ -30,3 +30,9 @@ Import is a merge. It does not silently erase existing feeds. Imported IDs are r
 The Learn page gives a short explanation of the catalogue, statistics, dates, gestures, and sources. This Wiki is the longer guide.
 
 The project and creator links are listed in Learn and on [Project and License](Project-and-License).
+
+---
+
+## Guide navigation
+
+[Home](Home) | [Feeds](Feeds) | [Logic Feed Settings](Logic-Feed-Settings) | [MY LIST](My-List) | [Search](Search) | [Title Details](Title-Details) | [Settings](Settings) | [Sharing and Backups](Sharing-and-Backups) | [Fan Rank](Fan-Rank) | [Sensitive Content](Sensitive-Content) | [Project and License](Project-and-License)

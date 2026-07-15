@@ -36,3 +36,9 @@ Double-tap the outer header card to open the custom feed actions:
 - Rearrange feed
 
 Rearrange mode shows a drag handle on the covers. It locks horizontal Home swiping while active so a title can be moved within the current feed. Done keeps the completed drops.
+
+---
+
+## Guide navigation
+
+[Home](Home) | [Feeds](Feeds) | [Logic Feed Settings](Logic-Feed-Settings) | [MY LIST](My-List) | [Search](Search) | [Title Details](Title-Details) | [Settings](Settings) | [Sharing and Backups](Sharing-and-Backups) | [Fan Rank](Fan-Rank) | [Sensitive Content](Sensitive-Content) | [Project and License](Project-and-License)
