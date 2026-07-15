@@ -15,17 +15,11 @@ Aeon is an open-source manhwa catalogue and feed viewer. This guide explains the
 </tr>
 <tr>
 <td><img src="https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/details-cloud.jpg" alt="Title details page" width="220"></td>
+<td><img src="https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/first-load.png" alt="First library load" width="220"></td>
 </tr>
 <tr>
 <td align="center">Title details</td>
-</tr>
-<tr>
-<td><img src="https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/first-load.png" alt="First library load" width="220"></td>
-<td></td>
-</tr>
-<tr>
 <td align="center">First library load</td>
-<td></td>
 </tr>
 </table>
 
