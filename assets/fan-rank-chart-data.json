@@ -1,48 +1,48 @@
 {
-  "generatedAt": "2026-07-15",
-  "catalogueTitles": 18697,
-  "metricAvailableTitles": 13014,
-  "metricUnavailableTitles": 5683,
-  "popularityTitles": 13012,
-  "favouritesTitles": 8901,
-  "fanPercentTitles": 8901,
-  "safeNormalEligibleTitles": 4483,
+  "generatedAt": "2026-07-16",
+  "catalogueTitles": 19004,
+  "metricAvailableTitles": 13176,
+  "metricUnavailableTitles": 5828,
+  "popularityTitles": 13172,
+  "favouritesTitles": 9008,
+  "fanPercentTitles": 9008,
+  "safeNormalEligibleTitles": 4517,
   "popularityDistribution": [
     {
       "label": "0-10",
-      "titles": 716
+      "titles": 679
     },
     {
       "label": "10-25",
-      "titles": 1460
+      "titles": 1478
     },
     {
       "label": "25-50",
-      "titles": 1463
+      "titles": 1449
     },
     {
       "label": "50-100",
-      "titles": 1540
+      "titles": 1591
     },
     {
       "label": "100-250",
-      "titles": 2222
+      "titles": 2269
     },
     {
       "label": "250-500",
-      "titles": 1689
+      "titles": 1690
     },
     {
       "label": "500-1K",
-      "titles": 1473
+      "titles": 1515
     },
     {
       "label": "1K-10K",
-      "titles": 2197
+      "titles": 2244
     },
     {
       "label": "10K-100K",
-      "titles": 250
+      "titles": 255
     },
     {
       "label": "100K+",
@@ -52,35 +52,35 @@
   "favouritesDistribution": [
     {
       "label": "0-10",
-      "titles": 5263
+      "titles": 5336
     },
     {
       "label": "10-25",
-      "titles": 1540
+      "titles": 1532
     },
     {
       "label": "25-50",
-      "titles": 809
+      "titles": 831
     },
     {
       "label": "50-100",
-      "titles": 523
+      "titles": 535
     },
     {
       "label": "100-250",
-      "titles": 429
+      "titles": 424
     },
     {
       "label": "250-500",
-      "titles": 184
+      "titles": 194
     },
     {
       "label": "500-1K",
-      "titles": 89
+      "titles": 91
     },
     {
       "label": "1K-10K",
-      "titles": 62
+      "titles": 63
     },
     {
       "label": "10K+",
@@ -90,69 +90,69 @@
   "fanPercentDistribution": [
     {
       "label": "0-1%",
-      "titles": 1586
+      "titles": 1645
     },
     {
       "label": "1%",
-      "titles": 3354
+      "titles": 3443
     },
     {
       "label": "2%",
-      "titles": 2191
+      "titles": 2157
     },
     {
       "label": "3%",
-      "titles": 888
+      "titles": 880
     },
     {
       "label": "4%",
-      "titles": 381
+      "titles": 382
     },
     {
       "label": "5-10%",
-      "titles": 411
+      "titles": 416
     },
     {
       "label": "10%+",
-      "titles": 90
+      "titles": 85
     }
   ],
   "examples": [
     {
       "id": 356461,
       "title": "A Life for a Lie",
-      "fanRank": 92,
-      "popularityPercentile": 72,
-      "fanPercent": 3.1,
-      "popularity": 556,
-      "favourites": 17
+      "fanRank": 90,
+      "popularityPercentile": 74,
+      "fanPercent": 2.9,
+      "popularity": 631,
+      "favourites": 18
     },
     {
       "id": 64113,
       "title": "I’m a Mom",
       "fanRank": 97,
       "popularityPercentile": 79,
-      "fanPercent": 4.4,
-      "popularity": 873,
+      "fanPercent": 4.2,
+      "popularity": 896,
       "favourites": 38
     },
     {
       "id": 35600,
       "title": "Knife in Her Heart",
-      "fanRank": 92,
+      "fanRank": 93,
       "popularityPercentile": 83,
-      "fanPercent": 3,
-      "popularity": 1139,
-      "favourites": 34
+      "fanPercent": 3.2,
+      "popularity": 1163,
+      "favourites": 37
     },
     {
       "id": 1314,
       "title": "Supsogui Dam",
       "fanRank": 98,
       "popularityPercentile": 86,
-      "fanPercent": 4.5,
-      "popularity": 1453,
-      "favourites": 65
+      "fanPercent": 4.6,
+      "popularity": 1494,
+      "favourites": 69
     },
     {
       "id": 1254,
@@ -160,8 +160,8 @@
       "fanRank": 91,
       "popularityPercentile": 98,
       "fanPercent": 2.8,
-      "popularity": 11352,
-      "favourites": 320
+      "popularity": 11526,
+      "favourites": 323
     },
     {
       "id": 5346,
@@ -169,53 +169,53 @@
       "fanRank": 100,
       "popularityPercentile": 99,
       "fanPercent": 7.2,
-      "popularity": 19124,
-      "favourites": 1379
+      "popularity": 19429,
+      "favourites": 1390
     },
     {
       "id": 9705,
       "title": "To Drown In You",
       "fanRank": 93,
-      "popularityPercentile": 82,
-      "fanPercent": 3.1,
-      "popularity": 1052,
-      "favourites": 33
+      "popularityPercentile": 83,
+      "fanPercent": 3.2,
+      "popularity": 1126,
+      "favourites": 36
     },
     {
       "id": 1432,
       "title": "The Return of the Disaster-Class Hero",
       "fanRank": 96,
       "popularityPercentile": 100,
-      "fanPercent": 3.7,
-      "popularity": 36248,
-      "favourites": 1339
+      "fanPercent": 3.8,
+      "popularity": 36749,
+      "favourites": 1411
     },
     {
       "id": 3029,
       "title": "My Beloved Oppressor",
-      "fanRank": 96,
+      "fanRank": 97,
       "popularityPercentile": 92,
-      "fanPercent": 3.8,
-      "popularity": 2671,
-      "favourites": 102
+      "fanPercent": 4,
+      "popularity": 2781,
+      "favourites": 112
     },
     {
       "id": 23934,
       "title": "Spirit Fingers",
       "fanRank": 100,
       "popularityPercentile": 96,
-      "fanPercent": 10.2,
-      "popularity": 5190,
-      "favourites": 529
+      "fanPercent": 10.1,
+      "popularity": 5241,
+      "favourites": 528
     },
     {
       "id": 6456,
       "title": "Juvenile Offender",
       "fanRank": 90,
-      "popularityPercentile": 94,
+      "popularityPercentile": 95,
       "fanPercent": 2.8,
-      "popularity": 3945,
-      "favourites": 110
+      "popularity": 4026,
+      "favourites": 111
     },
     {
       "id": 37320,
@@ -223,8 +223,8 @@
       "fanRank": 94,
       "popularityPercentile": 90,
       "fanPercent": 3.3,
-      "popularity": 2126,
-      "favourites": 70
+      "popularity": 2159,
+      "favourites": 71
     }
   ]
 }
