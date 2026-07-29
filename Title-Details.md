@@ -1,8 +1,8 @@
 # Title Details
 
-<img src="https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/title-details-iqoo-v4-grid.jpg" alt="Equal-size title detail screens for The Flower That Bloomed by a Cloud, The Spark in Your Eyes, The Stellar Swordmaster, and Barbarian Quest" width="600">
+<img src="https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/title-details-iqoo-v4-grid.jpg" alt="Title details for The Greatest Estate Developer" width="320">
 
-The Flower That Bloomed by a Cloud, The Spark in Your Eyes, The Stellar Swordmaster, and Barbarian Quest.
+The Greatest Estate Developer title details.
 
 ## Information shown
 
@@ -33,4 +33,4 @@ Back closes the details view and returns to the previous page. When the title wa
 
 ## Guide navigation
 
-[Home](Home) | [Feeds](Feeds) | [Logic Feed Settings](Logic-Feed-Settings) | [MY LIST](My-List) | [Search](Search) | [Title Details](Title-Details) | [Settings](Settings) | [Sharing and Backups](Sharing-and-Backups) | [Fan Rank](Fan-Rank) | [Sensitive Content](Sensitive-Content) | [Project and License](Project-and-License)
+[Home](Home) | [Feeds](Feeds) | [Logic Feed Settings](Logic-Feed-Settings) | [MY LIST](My-List) | [Search](Search) | [Updates](Updates) | [Title Details](Title-Details) | [Settings](Settings) | [Sharing and Backups](Sharing-and-Backups) | [Fan Rank](Fan-Rank) | [Sensitive Content](Sensitive-Content) | [Project and License](Project-and-License)

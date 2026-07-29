@@ -1,6 +1,6 @@
 # Settings
 
-<img src="https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/settings.jpg" alt="Settings page" width="220">
+<img src="https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/settings.jpg" alt="Settings page" width="320">
 
 *Settings page.*
 
@@ -35,4 +35,4 @@ The project and creator links are listed in Learn and on [Project and License](P
 
 ## Guide navigation
 
-[Home](Home) | [Feeds](Feeds) | [Logic Feed Settings](Logic-Feed-Settings) | [MY LIST](My-List) | [Search](Search) | [Title Details](Title-Details) | [Settings](Settings) | [Sharing and Backups](Sharing-and-Backups) | [Fan Rank](Fan-Rank) | [Sensitive Content](Sensitive-Content) | [Project and License](Project-and-License)
+[Home](Home) | [Feeds](Feeds) | [Logic Feed Settings](Logic-Feed-Settings) | [MY LIST](My-List) | [Search](Search) | [Updates](Updates) | [Title Details](Title-Details) | [Settings](Settings) | [Sharing and Backups](Sharing-and-Backups) | [Fan Rank](Fan-Rank) | [Sensitive Content](Sensitive-Content) | [Project and License](Project-and-License)

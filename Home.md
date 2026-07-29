@@ -6,10 +6,10 @@ Aeon is an open-source manhwa catalogue and feed viewer. This guide explains the
 
 <table><tr>
 <td><img src="https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/home-iqoo-v4.jpg" alt="Aeon Home screen with feed cards" width="100%"></td>
-<td><img src="https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/feeds-discover-iqoo-v4.jpg" alt="Aeon Feeds screen with Discover expanded" width="100%"></td>
+<td><img src="https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/feeds-discover-iqoo-v4.jpg" alt="Aeon Feeds screen with Trending expanded" width="100%"></td>
 </tr></table>
 
-Home and Feeds with Discover expanded. Both images use the same 393 x 874 mobile frame. The first library load is documented separately so it is not mixed with the Home screen.
+Home and Feeds with Trending expanded. The first library load is documented separately so it is not mixed with the Home screen.
 
 ## Pages
 
@@ -19,6 +19,7 @@ Home and Feeds with Discover expanded. Both images use the same 393 x 874 mobile
 - [Logic Feed Settings](Logic-Feed-Settings): filters, sorting, statistics, and display options.
 - [MY LIST](My-List): custom title lists, ordering, adding, removing, and rearranging.
 - [Search](Search): title, alias, creator, partial, and jumbled-word search.
+- [Updates](Updates): recent popularity milestones, status changes, and chapter updates.
 - [Title Details](Title-Details): title information, descriptions, tags, links, and actions.
 - [Settings](Settings): appearance, library refresh, session restoration, and backups.
 - [Sharing and Backups](Sharing-and-Backups): links, JSON files, imports, and exports.
@@ -58,4 +59,4 @@ The header-card shortcut adds a search field below the feed header. Results stay
 
 ## Guide navigation
 
-[Home](Home) | [Feeds](Feeds) | [Logic Feed Settings](Logic-Feed-Settings) | [MY LIST](My-List) | [Search](Search) | [Title Details](Title-Details) | [Settings](Settings) | [Sharing and Backups](Sharing-and-Backups) | [Fan Rank](Fan-Rank) | [Sensitive Content](Sensitive-Content) | [Project and License](Project-and-License)
+[Home](Home) | [Feeds](Feeds) | [Logic Feed Settings](Logic-Feed-Settings) | [MY LIST](My-List) | [Search](Search) | [Updates](Updates) | [Title Details](Title-Details) | [Settings](Settings) | [Sharing and Backups](Sharing-and-Backups) | [Fan Rank](Fan-Rank) | [Sensitive Content](Sensitive-Content) | [Project and License](Project-and-License)

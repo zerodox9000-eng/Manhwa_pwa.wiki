@@ -1,5 +1,9 @@
 # Search
 
+<img src="https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/search.jpg" alt="Search page with recently opened titles" width="320">
+
+*Search with recently opened titles.*
+
 ## Search fields
 
 The global search checks the main title, stored aliases, native and romanized titles, creator names, and other catalogue title fields.
@@ -31,4 +35,4 @@ Search sensitivity options are described on [Sensitive Content](Sensitive-Conten
 
 ## Guide navigation
 
-[Home](Home) | [Feeds](Feeds) | [Logic Feed Settings](Logic-Feed-Settings) | [MY LIST](My-List) | [Search](Search) | [Title Details](Title-Details) | [Settings](Settings) | [Sharing and Backups](Sharing-and-Backups) | [Fan Rank](Fan-Rank) | [Sensitive Content](Sensitive-Content) | [Project and License](Project-and-License)
+[Home](Home) | [Feeds](Feeds) | [Logic Feed Settings](Logic-Feed-Settings) | [MY LIST](My-List) | [Search](Search) | [Updates](Updates) | [Title Details](Title-Details) | [Settings](Settings) | [Sharing and Backups](Sharing-and-Backups) | [Fan Rank](Fan-Rank) | [Sensitive Content](Sensitive-Content) | [Project and License](Project-and-License)

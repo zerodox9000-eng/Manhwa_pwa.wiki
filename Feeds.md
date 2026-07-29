@@ -1,6 +1,6 @@
 # Feeds
 
-<img src="https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/feeds-discover.jpg" alt="Feeds page with Discover expanded" width="220">
+<img src="https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/feeds-discover.jpg" alt="Feeds page with Trending expanded" width="220">
 
 *Feeds page with LIST selected.*
 
@@ -46,4 +46,4 @@ See [Sharing and Backups](Sharing-and-Backups) for import behavior.
 
 ## Guide navigation
 
-[Home](Home) | [Feeds](Feeds) | [Logic Feed Settings](Logic-Feed-Settings) | [MY LIST](My-List) | [Search](Search) | [Title Details](Title-Details) | [Settings](Settings) | [Sharing and Backups](Sharing-and-Backups) | [Fan Rank](Fan-Rank) | [Sensitive Content](Sensitive-Content) | [Project and License](Project-and-License)
+[Home](Home) | [Feeds](Feeds) | [Logic Feed Settings](Logic-Feed-Settings) | [MY LIST](My-List) | [Search](Search) | [Updates](Updates) | [Title Details](Title-Details) | [Settings](Settings) | [Sharing and Backups](Sharing-and-Backups) | [Fan Rank](Fan-Rank) | [Sensitive Content](Sensitive-Content) | [Project and License](Project-and-License)
