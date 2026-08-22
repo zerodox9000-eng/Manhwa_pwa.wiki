@@ -16,3 +16,7 @@ When a family is off, its matching search results and built-in segment are unava
 Use the eye control in Feeds to decide whether an enabled sensitive segment is visible on Home. The Settings toggle and Home visibility are separate choices.
 
 Turning a family off also closes its temporary preview and removes it from the normal feed sequence.
+
+---
+
+[Previous: Fan Rank](Fan-Rank) · [Start here](Start-Here) · [Next: Project and license](Project-and-License)

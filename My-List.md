@@ -23,3 +23,7 @@ Filters hide titles from the grid. They do not remove those titles from MY LIST.
 ## Rearrange
 
 Start rearranging from the custom feed's title-selection controls. Drag the covers into place and confirm when done. Home feed swiping is paused only while this mode is open.
+
+---
+
+[Previous: Logic feed settings](Logic-Feed-Settings) · [Start here](Start-Here) · [Next: Search](Search)

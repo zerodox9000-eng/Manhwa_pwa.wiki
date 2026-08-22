@@ -25,3 +25,7 @@ Long descriptions can be expanded. Tags and source links keep their own space an
 ## Return to where you were
 
 Back returns to the page that opened the title. With session restore enabled, Home and feed positions are restored when possible.
+
+---
+
+[Previous: Updates](Updates) · [Start here](Start-Here) · [Next: Settings](Settings)

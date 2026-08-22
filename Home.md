@@ -30,3 +30,7 @@ The feed search field only searches titles already in that feed. Clear the field
 ## Returning to a feed
 
 When session restore is enabled, Aeon remembers the current feed, grid choice, and vertical position while you open a title and come back. A grid change can alter the row layout, so the app moves to the nearest safe position.
+
+---
+
+[Previous: Start here](Start-Here) · [Start here](Start-Here) · [Next: Feeds](Feeds)

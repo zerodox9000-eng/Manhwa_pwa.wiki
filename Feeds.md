@@ -36,3 +36,7 @@ The library order controls whether LIST or MY LIST appears first on Home. It doe
 ## Sharing
 
 A feed can be shared as a link or exported as JSON. Links are useful for small feeds. JSON is safer for large feeds and for keeping a local copy. See [Sharing and Backups](Sharing-and-Backups).
+
+---
+
+[Previous: Home](Home) · [Start here](Start-Here) · [Next: Logic feed settings](Logic-Feed-Settings)

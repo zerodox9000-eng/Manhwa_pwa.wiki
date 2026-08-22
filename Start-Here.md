@@ -21,3 +21,7 @@ Start with [Home](Home), or go straight to [Feeds](Feeds) if you want to change 
 ## Before you change anything
 
 Feed settings are saved locally. A backup from [Settings](Settings) gives you a way back before a large edit. Importing a backup merges it with the current setup. It does not replace the catalogue files.
+
+---
+
+[Start here](Start-Here) · [Next: Home](Home)

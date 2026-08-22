@@ -28,3 +28,7 @@ Show BL / GL families and Show Smut / Erotica control which sensitive search res
 - Reset entire app removes all local app data.
 
 The catalogue files are not part of a backup. Export one before making a large feed change.
+
+---
+
+[Previous: Title details](Title-Details) · [Start here](Start-Here) · [Next: Sharing and backups](Sharing-and-Backups)

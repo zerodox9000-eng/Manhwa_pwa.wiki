@@ -25,3 +25,7 @@ Shows observed chapter-count increases from the latest rolling seven days.
 Tap a title to open details. Back returns to the same Updates view, search, result count, and position when session state is available. Double-tap the Updates header to search within Updates. Long-press a title to use the normal Add to MY LIST flow.
 
 Updates reads a compact precomputed payload. It does not scan the whole catalogue history on the phone.
+
+---
+
+[Previous: Search](Search) · [Start here](Start-Here) · [Next: Title details](Title-Details)

@@ -26,3 +26,7 @@ Use Clear to remove the recent history. Clearing the search field also clears th
 Long-press a cover to enter selection mode. Tap covers to select or clear them, then use the selection dock to choose a MY LIST destination. A valid long press prevents the browser's context menu from interrupting the selection.
 
 Sensitive search options are described in [Sensitive Content](Sensitive-Content).
+
+---
+
+[Previous: MY LIST](My-List) · [Start here](Start-Here) · [Next: Updates](Updates)

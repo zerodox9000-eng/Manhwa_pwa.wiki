@@ -48,3 +48,7 @@ Add sort fields in priority order. The first field breaks the largest number of 
 ## Save safely
 
 Save applies the draft. Cancel keeps the previous saved rules. For a large feed change, export a backup first from [Settings](Settings).
+
+---
+
+[Previous: Feeds](Feeds) · [Start here](Start-Here) · [Next: MY LIST](My-List)

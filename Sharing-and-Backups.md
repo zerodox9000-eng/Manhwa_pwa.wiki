@@ -25,3 +25,7 @@ If a custom feed contains a catalogue ID that is not currently available, that m
 ## Which format to use
 
 Use a link for a small one-off share. Use JSON when the item is large or important enough to keep.
+
+---
+
+[Previous: Settings](Settings) · [Start here](Start-Here) · [Next: Fan Rank](Fan-Rank)

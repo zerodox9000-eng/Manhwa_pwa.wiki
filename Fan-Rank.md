@@ -30,3 +30,7 @@ These charts show the current catalogue's value bands. They are reference materi
 ![Favourites distribution](assets/favourites-distribution.svg)
 
 ![Fan percentage distribution](assets/fan-percent-distribution.svg)
+
+---
+
+[Previous: Sharing and backups](Sharing-and-Backups) · [Start here](Start-Here) · [Next: Sensitive content](Sensitive-Content)
