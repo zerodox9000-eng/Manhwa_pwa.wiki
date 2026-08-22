@@ -39,4 +39,4 @@ A feed can be shared as a link or exported as JSON. Links are useful for small f
 
 ---
 
-[Home](Home) · [Logic feed settings](Logic-Feed-Settings)
+[Home](Home-Feed) · [Logic feed settings](Logic-Feed-Settings)
