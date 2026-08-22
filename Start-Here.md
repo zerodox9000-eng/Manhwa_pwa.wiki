@@ -24,4 +24,4 @@ Feed settings are saved locally. A backup from [Settings](Settings) gives you a 
 
 ---
 
-[Start here](Start-Here) · [Next: Home](Home)
+[Home](Home)

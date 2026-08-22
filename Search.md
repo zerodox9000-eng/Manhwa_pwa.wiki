@@ -29,4 +29,4 @@ Sensitive search options are described in [Sensitive Content](Sensitive-Content)
 
 ---
 
-[Previous: MY LIST](My-List) · [Start here](Start-Here) · [Next: Updates](Updates)
+[MY LIST](My-List) · [Updates](Updates)

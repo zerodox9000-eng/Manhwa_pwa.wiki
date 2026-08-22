@@ -33,4 +33,4 @@ When session restore is enabled, Aeon remembers the current feed, grid choice, a
 
 ---
 
-[Previous: Start here](Start-Here) · [Start here](Start-Here) · [Next: Feeds](Feeds)
+[Start here](Start-Here) · [Feeds](Feeds)

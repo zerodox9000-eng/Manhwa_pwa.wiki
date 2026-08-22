@@ -51,4 +51,4 @@ Save applies the draft. Cancel keeps the previous saved rules. For a large feed 
 
 ---
 
-[Previous: Feeds](Feeds) · [Start here](Start-Here) · [Next: MY LIST](My-List)
+[Feeds](Feeds) · [MY LIST](My-List)

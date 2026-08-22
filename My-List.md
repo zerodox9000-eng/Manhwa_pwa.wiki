@@ -26,4 +26,4 @@ Start rearranging from the custom feed's title-selection controls. Drag the cove
 
 ---
 
-[Previous: Logic feed settings](Logic-Feed-Settings) · [Start here](Start-Here) · [Next: Search](Search)
+[Logic feed settings](Logic-Feed-Settings) · [Search](Search)

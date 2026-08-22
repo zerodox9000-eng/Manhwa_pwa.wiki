@@ -33,4 +33,4 @@ These charts show the current catalogue's value bands. They are reference materi
 
 ---
 
-[Previous: Sharing and backups](Sharing-and-Backups) · [Start here](Start-Here) · [Next: Sensitive content](Sensitive-Content)
+[Sharing and backups](Sharing-and-Backups) · [Sensitive content](Sensitive-Content)

@@ -28,4 +28,4 @@ Use a link for a small one-off share. Use JSON when the item is large or importa
 
 ---
 
-[Previous: Settings](Settings) · [Start here](Start-Here) · [Next: Fan Rank](Fan-Rank)
+[Settings](Settings) · [Fan Rank](Fan-Rank)
