@@ -1,36 +1,27 @@
-# Title Details
+# Title details
 
-<img src="https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/title-details-iqoo-v4-grid.jpg" alt="Title details for The Greatest Estate Developer" width="320">
+The details page brings together the information available for one title.
 
-The Greatest Estate Developer title details.
+![Title details page](assets/title-details-iqoo-v4-grid.jpg)
 
-## Information shown
+## What you may see
 
-The details page can show the cover, title, creators, release year, status, chapter count, Fan Rank, popularity, favourites, description, tags, and available source links.
+- cover, title, and creator credits
+- year, status, and chapter count
+- description, genres, and tags
+- Fan Rank, popularity, favourites, score, or other available stats
+- links to MangaBaka, AniList, MangaUpdates, and other sources
 
-The values come from the current catalogue export. Some titles do not have every statistic or source.
-
-## Description
-
-Tap the description to expand it. Tap again to return to the shorter view. The expanded text is capped so an unusually long source description does not take over the page.
+Records do not all contain the same fields. Missing statistics or links are left out rather than shown as empty boxes.
 
 ## Actions
 
-Use the three-dot action button to access the title actions, including:
+Use the top actions or the three-dot menu to add the title to MY LIST, share it, open source links, and adjust the details view where available.
 
-- Add the title to MY LIST
-- Share the title
-- Open available source links
-- Open detail customization
+## Description and tags
 
-Source links open the matching source page. The available links depend on the catalogue record.
+Long descriptions can be expanded. Tags and source links keep their own space and remain readable across phone and desktop layouts.
 
-## Returning to a feed
+## Return to where you were
 
-Back closes the details view and returns to the previous page. When the title was opened from Home or a feed, the feed and its saved vertical position are retained when session data is available.
-
----
-
-## Guide navigation
-
-[Home](Home) | [Feeds](Feeds) | [Logic Feed Settings](Logic-Feed-Settings) | [MY LIST](My-List) | [Search](Search) | [Updates](Updates) | [Title Details](Title-Details) | [Settings](Settings) | [Sharing and Backups](Sharing-and-Backups) | [Fan Rank](Fan-Rank) | [Sensitive Content](Sensitive-Content) | [Project and License](Project-and-License)
+Back returns to the page that opened the title. With session restore enabled, Home and feed positions are restored when possible.

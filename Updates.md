@@ -1,41 +1,27 @@
 # Updates
 
-Updates records recent changes for titles covered by Aeon's discovery catalogue. Use the three tabs to switch between the available views.
+Updates is a separate page for recent changes in the catalogue. It has one active view at a time.
 
-## Popularity Milestones
+## Popularity
 
-<img src="https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/updates-popularity.jpg" alt="Popularity Milestones in Updates" width="320">
+Shows the first upward milestone a title reached during the latest rolling year. It uses the same normal discovery pool as the built-in feeds and does not show duplicate re-entries or falls.
 
-This view shows titles reaching Deep Cut, Underground, Upcoming, Mainstream, or Top 1%. A milestone stays in the history after it is reached. The newest milestones appear first.
+![Popularity updates](assets/updates-popularity.jpg)
 
-## Status Changes
+## Status
 
-<img src="https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/updates-status.jpg" alt="Status Changes in Updates" width="320">
+Shows known changes between Releasing, Hiatus, and Completed during the latest rolling three months. A change is shown only when both the old and new status are known.
 
-This view shows recent moves between Releasing, Hiatus, and Completed. It records the new status, the previous status, and when the change was observed.
+![Status updates](assets/updates-status.jpg)
 
-## Chapter Updates
+## Chapters
 
-<img src="https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/updates-chapters.jpg" alt="Chapter Updates in Updates" width="320">
+Shows observed chapter-count increases from the latest rolling seven days.
 
-This view shows recent chapter-count increases. It lists the current chapter count, the increase, and when the change was observed.
+![Chapter updates](assets/updates-chapters.jpg)
 
-## Opening and saving titles
+## Actions
 
-Tap a card to open its title details. Back returns to the same Updates tab and position.
+Tap a title to open details. Back returns to the same Updates view, search, result count, and position when session state is available. Double-tap the Updates header to search within Updates. Long-press a title to use the normal Add to MY LIST flow.
 
-Hold a card to select the title, then add it to one or more MY LIST feeds. Double-tap the Updates header to search for a title within Updates.
-
-## Time periods
-
-- Popularity Milestones covers milestones reached during the rolling past year.
-- Status Changes covers the rolling past three months.
-- Chapter Updates covers the current rolling week.
-
-Updates is rebuilt from the daily catalogue data. It does not estimate missing changes.
-
----
-
-## Guide navigation
-
-[Home](Home) | [Feeds](Feeds) | [Logic Feed Settings](Logic-Feed-Settings) | [MY LIST](My-List) | [Search](Search) | [Updates](Updates) | [Title Details](Title-Details) | [Settings](Settings) | [Sharing and Backups](Sharing-and-Backups) | [Fan Rank](Fan-Rank) | [Sensitive Content](Sensitive-Content) | [Project and License](Project-and-License)
+Updates reads a compact precomputed payload. It does not scan the whole catalogue history on the phone.

@@ -1,15 +1,23 @@
-# First Library Load
+# Start here
 
-The first time Aeon opens, it prepares the local catalogue before showing the feeds. The screen stays visible while the library version is checked and the offline data is opened.
+Aeon is a local-first catalogue and feed reader for manhwa, webtoons, and related titles. It keeps your feed setup in the browser and lets you browse the catalogue through lists, search, updates, and title details.
 
-<img src="https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/first-load-iqoo-v4.jpg" alt="Aeon first library load screen" width="393">
+## The first load
 
-The loading screen is a normal part of the first load. Later opens use the saved local catalogue when it is available.
+The first launch downloads the catalogue data needed by the app. Keep the page open while it checks the library version and prepares the local copy. Later launches can use that saved copy until you refresh it.
 
-Return to [Home](Home) or continue to [Settings](Settings).
+![First library load screen](assets/first-load-user.jpg)
 
----
+## A quick map
 
-## Guide navigation
+- Home is the reading view. Move between feeds and open titles from their covers.
+- Feeds is where you arrange LIST, MY LIST, and their segments.
+- Search finds titles, aliases, creators, and fragments.
+- Updates shows recent popularity milestones, status changes, and chapter increases.
+- Settings controls appearance, library refresh, backups, session restore, and optional sensitive content.
 
-[Home](Home) | [Feeds](Feeds) | [Logic Feed Settings](Logic-Feed-Settings) | [MY LIST](My-List) | [Search](Search) | [Updates](Updates) | [Title Details](Title-Details) | [Settings](Settings) | [Sharing and Backups](Sharing-and-Backups) | [Fan Rank](Fan-Rank) | [Sensitive Content](Sensitive-Content) | [Project and License](Project-and-License)
+Start with [Home](Home), or go straight to [Feeds](Feeds) if you want to change the default layout.
+
+## Before you change anything
+
+Feed settings are saved locally. A backup from [Settings](Settings) gives you a way back before a large edit. Importing a backup merges it with the current setup. It does not replace the catalogue files.

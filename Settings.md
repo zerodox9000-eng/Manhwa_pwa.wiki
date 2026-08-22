@@ -1,38 +1,30 @@
 # Settings
 
-<img src="https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/settings.jpg" alt="Settings page" width="320">
+Settings controls the parts of Aeon that are shared across pages.
 
-*Settings page.*
+![Settings page](assets/settings.jpg)
 
 ## Appearance
 
-Choose an accent color. It is used for active navigation, selected controls, and other highlighted states.
+Choose the accent color used for active navigation, selected controls, and other highlights. The page and title surfaces keep the app's glass style while the accent changes.
 
 ## Library
 
-The Library section shows the number of titles currently available. **Refresh** checks the published library version. If the version is unchanged, the saved library remains in place. If it changed, the app downloads the required update and saves it locally.
+Refresh checks the published catalogue version. If nothing changed, the saved library stays in place. If there is an update, Aeon downloads the required data and saves it locally.
 
 ## Session
 
-**Restore last session** controls whether Aeon reopens the previous page, feed, and position when possible. Turn it off when every opening should start from the normal default state.
+Restore last session controls whether the app reopens the previous route, feed, grid state, and position when possible. Turn it off when each launch should start from the normal default.
 
-## Backups
+## Sensitive content
 
-- **Export JSON backup** saves feeds, MY LIST collections, segments, settings, and related local configuration.
-- **Import JSON** previews the file before merging it into the current setup.
-- **Reset current profile** removes the current profile's local feeds and settings.
-- **Reset entire app** removes all local app data.
+Show BL / GL families and Show Smut / Erotica control which sensitive search results and built-in segments are available. Both start off. See [Sensitive Content](Sensitive-Content).
 
-Import is a merge. It does not silently erase existing feeds. Imported IDs are regenerated where needed so existing content is not overwritten.
+## Backups and reset
 
-## Learn and project links
+- Export JSON backup saves feeds, segments, MY LIST membership, order, visibility, settings, and related local configuration.
+- Import JSON previews a merge before applying it.
+- Reset current profile removes the current profile's local feeds and settings.
+- Reset entire app removes all local app data.
 
-The Learn page gives a short explanation of the catalogue, statistics, dates, gestures, and sources. This Wiki is the longer guide.
-
-The project and creator links are listed in Learn and on [Project and License](Project-and-License).
-
----
-
-## Guide navigation
-
-[Home](Home) | [Feeds](Feeds) | [Logic Feed Settings](Logic-Feed-Settings) | [MY LIST](My-List) | [Search](Search) | [Updates](Updates) | [Title Details](Title-Details) | [Settings](Settings) | [Sharing and Backups](Sharing-and-Backups) | [Fan Rank](Fan-Rank) | [Sensitive Content](Sensitive-Content) | [Project and License](Project-and-License)
+The catalogue files are not part of a backup. Export one before making a large feed change.

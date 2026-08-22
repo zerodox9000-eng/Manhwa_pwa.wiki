@@ -1,62 +1,32 @@
 # Home
 
-Aeon is an open-source manhwa catalogue and feed viewer. This guide explains the app without requiring a separate introduction page.
+Home is the main browsing screen. It shows the visible feeds in the order you set in [Feeds](Feeds).
 
-## Screens
+![Home feed view](assets/home-iqoo-v4.jpg)
 
-<table><tr>
-<td><img src="https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/home-iqoo-v4.jpg" alt="Aeon Home screen with feed cards" width="100%"></td>
-<td><img src="https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/feeds-discover-iqoo-v4.jpg" alt="Aeon Feeds screen with Trending expanded" width="100%"></td>
-</tr></table>
+![Feeds view](assets/feeds-discover-iqoo-v4.jpg)
 
-Home and Feeds with Trending expanded. The first library load is documented separately so it is not mixed with the Home screen.
+## Move between feeds
 
-## Pages
+On a phone, swipe across the feed area to move to the previous or next feed. Keep the gesture horizontal. Scroll up and down inside the current feed for its titles.
 
-- [First Library Load](Start-Here): what the initial local catalogue load looks like.
-- [Home](Home): feed order, swiping, position memory, and shortcuts.
-- [Feeds](Feeds): LIST, MY LIST, segments, feed creation, sharing, and exports.
-- [Logic Feed Settings](Logic-Feed-Settings): filters, sorting, statistics, and display options.
-- [MY LIST](My-List): custom title lists, ordering, adding, removing, and rearranging.
-- [Search](Search): title, alias, creator, partial, and jumbled-word search.
-- [Updates](Updates): recent popularity milestones, status changes, and chapter updates.
-- [Title Details](Title-Details): title information, descriptions, tags, links, and actions.
-- [Settings](Settings): appearance, library refresh, session restoration, and backups.
-- [Sharing and Backups](Sharing-and-Backups): links, JSON files, imports, and exports.
-- [Fan Rank](Fan-Rank): calculation, catalogue distribution, and examples.
-- [Sensitive Content](Sensitive-Content): optional BL, GL, Yaoi, Yuri, and SMUT/EROTICA settings.
-- [Project and License](Project-and-License): source repository, creator link, and MIT license.
+On a wide screen, use the previous and next controls in the feed header. The feed itself still scrolls vertically.
 
-## Feed swiping
-
-Swipe left or right across the feed area to move between Home feeds. Each feed is a separate page. Vertical scrolling inside a feed is independent from horizontal feed movement.
-
-The feed order is the order shown in Feeds. Segments appear in their order, followed by the feeds inside each segment. A feed hidden from Home remains available in Feeds.
-
-## Segment visibility
-
-Use the eye control on a segment in Feeds to decide whether its feeds are included on Home. Hiding a segment does not delete the segment or its feeds.
-
-## Feed position memory
-
-Aeon remembers the vertical position for a feed. Opening a title and going back returns to that feed position when the browser still has the saved session state.
-
-If a feed has never been opened, it starts at the top. Changing the grid columns can change the row layout, so the app may use the nearest safe position after a grid change.
+The order is segment order first, then feed order inside each segment. A hidden segment stays available in Feeds but does not add its feeds to Home.
 
 ## Home shortcuts
 
-- Double-tap **Home** in the bottom navigation to return to the first visible Home feed at its top.
-- On Home, double-tap a feed title to open that feed's settings.
-- Double-tap the surrounding feed header card to search titles already inside that feed.
+- Double-tap Home in the main navigation to return to the first visible feed at the top.
+- Double-tap a logic-feed title to open that feed's settings.
+- Double-tap a feed header card to search within the current feed.
+- Tap a cover once to open its title details.
 
-The title shortcut and the header-card shortcut are separate. Tapping a cover opens its title details.
+Custom feeds use the header shortcut for Search in feed and Add to feed. Rearranging a custom feed starts from its title-selection controls.
 
-## Inline feed search
+## Search inside a feed
 
-The header-card shortcut adds a search field below the feed header. Results stay inside the current feed and keep their original feed rank number. Clear the field to show the full feed again.
+The feed search field only searches titles already in that feed. Clear the field to restore the full feed. Existing rank numbers stay tied to their original feed positions.
 
----
+## Returning to a feed
 
-## Guide navigation
-
-[Home](Home) | [Feeds](Feeds) | [Logic Feed Settings](Logic-Feed-Settings) | [MY LIST](My-List) | [Search](Search) | [Updates](Updates) | [Title Details](Title-Details) | [Settings](Settings) | [Sharing and Backups](Sharing-and-Backups) | [Fan Rank](Fan-Rank) | [Sensitive Content](Sensitive-Content) | [Project and License](Project-and-License)
+When session restore is enabled, Aeon remembers the current feed, grid choice, and vertical position while you open a title and come back. A grid change can alter the row layout, so the app moves to the nearest safe position.

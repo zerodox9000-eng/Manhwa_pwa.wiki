@@ -1,38 +1,28 @@
 # Search
 
-<img src="https://github.com/zerodox9000-eng/Manhwa_pwa/wiki/assets/search.jpg" alt="Search page with recently opened titles" width="320">
+Global Search looks through the title fields stored in the catalogue.
 
-*Search with recently opened titles.*
+![Search with recently opened titles](assets/search.jpg)
 
-## Search fields
+## What it matches
 
-The global search checks the main title, stored aliases, native and romanized titles, creator names, and other catalogue title fields.
+Search can match:
 
-It supports:
+- display, source, native, and romanized titles
+- stored aliases
+- author and artist names
+- complete words, fragments, and words entered in a different order
 
-- Complete title names
-- Partial words and fragments
-- Words entered in a different order
-- Creator names
+Complete query words are checked before fuzzy matching. Results keep the app's relevance order and are limited to 120 titles.
 
-Search results are limited to the first 120 matches for a responsive list.
+## Recently opened
 
-## Clearing a search
+Recently Opened contains titles you actually opened from Search. It stores up to 99 titles, newest first. Selecting a title for MY LIST does not add it to this history.
 
-Use the clear control in the search field. It clears the text, pending search work, and results together. Leaving Search and returning does not restore text that you already cleared.
+Use Clear to remove the recent history. Clearing the search field also clears the current results.
 
-Recent titles opened from Search appear under Recently Opened. This is title history, not a copy of the search text. Clear removes that history.
+## Select titles for MY LIST
 
-## Selecting titles for MY LIST
+Long-press a cover to enter selection mode. Tap covers to select or clear them, then use the selection dock to choose a MY LIST destination. A valid long press prevents the browser's context menu from interrupting the selection.
 
-Hold a title cover to enter selection mode. Tap covers to select or clear them. The selection dock shows the count and an Add action. Add opens the MY LIST destination picker.
-
-The browser context menu is suppressed after a valid long press so selection mode can be used on a cover.
-
-Search sensitivity options are described on [Sensitive Content](Sensitive-Content).
-
----
-
-## Guide navigation
-
-[Home](Home) | [Feeds](Feeds) | [Logic Feed Settings](Logic-Feed-Settings) | [MY LIST](My-List) | [Search](Search) | [Updates](Updates) | [Title Details](Title-Details) | [Settings](Settings) | [Sharing and Backups](Sharing-and-Backups) | [Fan Rank](Fan-Rank) | [Sensitive Content](Sensitive-Content) | [Project and License](Project-and-License)
+Sensitive search options are described in [Sensitive Content](Sensitive-Content).
