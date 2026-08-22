@@ -2,9 +2,9 @@
 
 Home is the main browsing screen. It shows the visible feeds in the order you set in [Feeds](Feeds).
 
-![Home feed view](assets/home-iqoo-v4.jpg)
+<img src="assets/home-iqoo-v4.jpg" width="640" alt="Home feed view">
 
-![Feeds view](assets/feeds-discover-iqoo-v4.jpg)
+<img src="assets/feeds-discover-iqoo-v4.jpg" width="640" alt="Feeds view">
 
 ## Move between feeds
 

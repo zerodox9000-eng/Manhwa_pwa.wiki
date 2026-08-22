@@ -25,11 +25,11 @@ Fan Rank is available only when the record has the statistics needed for it. Oth
 
 These charts show the current catalogue's value bands. They are reference material, not fixed ratings. A library update can change the counts and shape.
 
-![Popularity distribution](assets/popularity-distribution.svg)
+<img src="assets/popularity-distribution.svg" width="640" alt="Popularity distribution">
 
-![Favourites distribution](assets/favourites-distribution.svg)
+<img src="assets/favourites-distribution.svg" width="640" alt="Favourites distribution">
 
-![Fan percentage distribution](assets/fan-percent-distribution.svg)
+<img src="assets/fan-percent-distribution.svg" width="640" alt="Fan percentage distribution">
 
 ---
 

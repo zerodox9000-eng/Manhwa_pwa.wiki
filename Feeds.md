@@ -2,7 +2,7 @@
 
 Feeds is the place to manage what appears on Home. It has two separate libraries.
 
-![Feeds page](assets/feeds-discover.jpg)
+<img src="assets/feeds-discover.jpg" width="640" alt="Feeds page">
 
 ## LIST and MY LIST
 

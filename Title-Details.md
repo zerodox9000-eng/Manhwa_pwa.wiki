@@ -2,7 +2,7 @@
 
 The details page brings together the information available for one title.
 
-![Title details page](assets/title-details-iqoo-v4-grid.jpg)
+<img src="assets/title-details-iqoo-v4-grid.jpg" width="640" alt="Title details page">
 
 ## What you may see
 

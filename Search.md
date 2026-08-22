@@ -2,7 +2,7 @@
 
 Global Search looks through the title fields stored in the catalogue.
 
-![Search with recently opened titles](assets/search.jpg)
+<img src="assets/search.jpg" width="640" alt="Search with recently opened titles">
 
 ## What it matches
 

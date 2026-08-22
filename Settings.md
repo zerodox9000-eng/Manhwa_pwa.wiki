@@ -2,7 +2,7 @@
 
 Settings controls the parts of Aeon that are shared across pages.
 
-![Settings page](assets/settings.jpg)
+<img src="assets/settings.jpg" width="640" alt="Settings page">
 
 ## Appearance
 
