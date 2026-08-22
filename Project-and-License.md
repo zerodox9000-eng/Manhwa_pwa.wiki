@@ -12,4 +12,4 @@ Aeon is independent and is not affiliated with the catalogue, statistics, publis
 
 ---
 
-[Sensitive content](Sensitive-Content)
+Previous: [Sensitive content](Sensitive-Content) · **Project and license**

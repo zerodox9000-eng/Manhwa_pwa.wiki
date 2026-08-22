@@ -28,4 +28,4 @@ Updates reads a compact precomputed payload. It does not scan the whole catalogu
 
 ---
 
-[Search](Search) · [Title details](Title-Details)
+Previous: [Search](Search) · **Updates** · Next: [Title details](Title-Details)

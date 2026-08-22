@@ -28,4 +28,4 @@ Back returns to the page that opened the title. With session restore enabled, Ho
 
 ---
 
-[Updates](Updates) · [Settings](Settings)
+Previous: [Updates](Updates) · **Title details** · Next: [Settings](Settings)

@@ -19,4 +19,4 @@ Turning a family off also closes its temporary preview and removes it from the n
 
 ---
 
-[Fan Rank](Fan-Rank) · [Project and license](Project-and-License)
+Previous: [Fan Rank](Fan-Rank) · **Sensitive content** · Next: [Project and license](Project-and-License)
