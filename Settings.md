@@ -31,4 +31,4 @@ The catalogue files are not part of a backup. Export one before making a large f
 
 ---
 
-Previous: [Title details](Title-Details) · **Settings** · Next: [Sharing and backups](Sharing-and-Backups)
+Previous: [Title details](Title-Details) · Current: **Settings** · Next: [Sharing and backups](Sharing-and-Backups)

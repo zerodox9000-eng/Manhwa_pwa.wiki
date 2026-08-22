@@ -33,4 +33,4 @@ These charts show the current catalogue's value bands. They are reference materi
 
 ---
 
-Previous: [Sharing and backups](Sharing-and-Backups) · **Fan Rank** · Next: [Sensitive content](Sensitive-Content)
+Previous: [Sharing and backups](Sharing-and-Backups) · Current: **Fan Rank** · Next: [Sensitive content](Sensitive-Content)
