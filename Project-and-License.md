@@ -1,6 +1,6 @@
 # Project and license
 
-Aeon is made by [ZERO_DOX](https://www.reddit.com/u/ZERO_DOX/). You can use the app, read its code, or see its license here:
+Aeon is an open-source project by [ZERO_DOX](https://www.reddit.com/u/ZERO_DOX/).
 
 - [Frontend source](https://github.com/zerodox9000-eng/Manhwa_pwa)
 - [Open the app](https://zerodox9000-eng.github.io/Manhwa_pwa/)

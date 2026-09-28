@@ -1,30 +1,30 @@
 # Feeds
 
-Use Feeds to decide what shows up on Home. There are two sides to it: LIST and MY LIST.
+Feeds manages what appears on Home. It has two sections, LIST and MY LIST.
 
 <img src="assets/feeds-discover.jpg" width="640" alt="Feeds page">
 
-LIST feeds choose titles for you using saved rules and the current catalogue. MY LIST feeds contain titles you add yourself. Each side has its own segments and an UNSEGMENTED section. New feeds start in UNSEGMENTED on the side you have open.
+LIST feeds select titles using saved rules and the current catalogue. MY LIST feeds contain titles added manually. Each section has its own segments and an UNSEGMENTED section. New feeds start in UNSEGMENTED within the selected section.
 
 ## Segments
 
-A segment groups feeds under a name. Tap it to collapse or expand it. Its controls let you rename, move, export, or delete it. The eye control hides its feeds from Home without deleting them.
+A segment groups feeds under a name. Tapping the segment collapses or expands it. Its controls allow renaming, moving, exporting, and deleting. The eye control hides its feeds from Home without deleting them.
 
-If you delete a segment, you can move its feeds into UNSEGMENTED or delete the feeds too. UNSEGMENTED itself cannot be deleted.
+When deleting a segment, its feeds can move to UNSEGMENTED or be deleted too. UNSEGMENTED cannot be deleted.
 
 ## Feed actions
 
-Tap a feed row to browse it. The actions menu lets you edit, share, export, move, or delete it. A LIST feed stays on the LIST side, and a MY LIST feed stays on the MY LIST side.
+Tapping a feed row opens it. The actions menu has edit, share, export, move, and delete controls. Moving a feed does not transfer it between LIST and MY LIST.
 
 Switch to edit mode to rearrange feeds and segments.
 
 ## Home order
 
-You can put LIST or MY LIST first on Home. They remain separate libraries either way.
+The library order determines whether LIST or MY LIST appears first on Home. The two sections remain separate.
 
 ## Sharing
 
-Share a small feed with a link. For a large feed or a copy you want to keep, export a JSON file. [Sharing and backups](Sharing-and-Backups) explains what each option includes.
+Feeds can be shared by link or exported as JSON. Links suit small feeds; JSON suits larger feeds and saved copies. See [Sharing and backups](Sharing-and-Backups).
 
 ---
 

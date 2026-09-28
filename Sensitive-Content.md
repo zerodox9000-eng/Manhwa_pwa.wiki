@@ -1,6 +1,6 @@
 # Sensitive content
 
-Aeon hides BL / GL and Smut / Erotica by default. You can opt into either group separately in [Settings](Settings).
+Aeon hides BL / GL and Smut / Erotica by default. [Settings](Settings) has a separate switch for each group.
 
 ## Choose what to include
 
@@ -9,11 +9,11 @@ Aeon hides BL / GL and Smut / Erotica by default. You can opt into either group 
 
 Both switches start off.
 
-## What changes when you turn one on
+## Effect of each switch
 
 The matching titles become available in Search, and their built-in segment appears in Feeds. That segment will not automatically show on Home.
 
-To put it on Home, use the eye control in Feeds. The Settings switch controls availability; the eye controls Home visibility.
+The eye control in Feeds determines whether an enabled segment appears on Home. The Settings switch controls availability, not Home visibility.
 
 Turn the switch off again to hide those search results and remove the segment from the normal feed sequence. Aeon also closes any temporary preview of that group.
 

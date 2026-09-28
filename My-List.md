@@ -1,28 +1,28 @@
 # MY LIST
 
-MY LIST is for feeds you fill yourself. You can mix AniList, Non-AniList, and eligible OEL titles in one feed.
+MY LIST feeds contain manually selected titles. A feed can mix AniList, Non-AniList, and eligible OEL titles.
 
 ## Add titles
 
-Open a MY LIST feed and choose Add to feed. You can also pick titles while browsing Search or a LIST feed, then choose a destination from the selection bar. You can add the same selection to more than one MY LIST feed.
+Open a MY LIST feed and choose Add to feed. Titles can also be selected in Search or a LIST feed. The selection bar can add the selection to one or more MY LIST feeds.
 
-Search by title, alias, creator, or part of a word. Your selected covers stay selected while you run another search. Aeon skips duplicates already in the feed.
+Search accepts titles, aliases, creators, and word fragments. Selected covers remain selected across searches. Aeon ignores duplicates already in the feed.
 
 ## Remove titles
 
-In the feed's actions, choose Remove, select the covers, and confirm. This takes titles out of that feed, not your other feeds.
+To remove titles, open the feed actions, choose Remove, select covers, and confirm. Other feeds are unaffected.
 
 ## Order
 
-Automatic order follows the sort rules you saved. If you drag covers into place, Aeon switches to Custom order. Choosing a sort preset or changing an advanced sort rule switches back to automatic order.
+Automatic order follows the saved sort rules. Dragging covers switches the feed to Custom order. Selecting a sort preset or changing an advanced sort rule switches it back to automatic order.
 
-You can put newly added titles at the top or bottom. In automatic order, you can also choose where Non-AniList titles sit; AniList titles follow your chosen AniList sort.
+New titles can go at the top or bottom. Automatic order also has a placement choice for Non-AniList titles; AniList titles follow the selected AniList sort.
 
-Filters can hide a title from the grid, but it stays in your MY LIST feed.
+Filters hide titles from the grid without removing them from the feed.
 
 ## Rearrange
 
-Open the feed's title-selection controls, start rearranging, then drag covers where you want them. Confirm when you are done. While rearranging, sideways swipes will not switch Home feeds.
+Rearrangement starts from the feed's title-selection controls. Drag covers into place and confirm. Sideways swipes do not switch Home feeds while rearranging.
 
 ---
 

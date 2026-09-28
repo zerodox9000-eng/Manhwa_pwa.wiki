@@ -1,6 +1,6 @@
 # Fan Rank
 
-Popularity tells you how many AniList users have a title on their lists. Fan Rank asks a different question: how often do those readers mark it as a favourite?
+AniList popularity counts users who have a title on their lists. Fan Rank compares its favourites with that popularity, then places the result among eligible manhwa.
 
 ## Reading the numbers
 
@@ -18,9 +18,9 @@ The first step is a simple ratio:
 
 For example, 820 favourites among 10,134 AniList users gives a raw Fan% of about 8.1%.
 
-Aeon adjusts for confidence before comparing eligible titles as a percentile. The Fan Rank you see is not the raw 8.1%. It can change as AniList numbers and the catalogue change.
+Aeon adjusts for confidence before calculating the percentile. Fan Rank is not the raw 8.1% ratio. It can change with AniList statistics or catalogue updates.
 
-You will only see Fan Rank where Aeon has the AniList numbers it needs. Other sources use different, available stats.
+Fan Rank appears only where the needed AniList statistics are available. Other sources use compatible metrics.
 
 ## Catalogue distributions
 

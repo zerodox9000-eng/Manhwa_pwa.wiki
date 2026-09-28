@@ -1,23 +1,25 @@
-# Welcome to Aeon
+# Aeon guide
 
-Aeon helps you find manhwa and keep your own reading lists. You can browse ready-made feeds, search the catalogue, check recent updates, or build a feed around exactly what you want to read. Your feed setup stays in your browser.
+Aeon is a manhwa catalogue with built-in feeds, search, recent updates, and personal lists. Feeds and settings are saved in the browser.
 
 ## Opening Aeon for the first time
 
-The first visit takes a little longer because Aeon saves a copy of the catalogue on your device. Keep the page open until the loading screen finishes. After that, it can use the saved copy and check for newer data when you refresh.
+On the first visit, Aeon saves a copy of the catalogue on the device. Keep the page open until loading finishes. Later visits use that copy until a refresh finds newer data.
 
 <img src="assets/first-load-loading.jpg" width="640" alt="Aeon loading screen">
 
-## Where to start
+## Main pages
 
-Try [Home](Home-Feed) if you want to browse. Swipe between feeds and tap a cover to see a title's details. To change which feeds appear, open [Feeds](Feeds). You can also [search](Search) for a title or check [Updates](Updates) for recent chapter, status, and popularity changes.
+- [Home](Home-Feed) shows feeds and title covers.
+- [Feeds](Feeds) controls feed order, segments, and visibility.
+- [Search](Search) finds titles and creators.
+- [Updates](Updates) shows recent chapter, status, and popularity changes.
+- [MY LIST](My-List) contains titles added by the user. LIST feeds select titles by rules such as tags, year, and sort order.
 
-Want to keep a personal reading list? [MY LIST](My-List) is for titles you pick yourself. LIST feeds use rules instead, such as tags, year, and sort order.
+## Backups
 
-## Save your setup
-
-Your feeds and settings live in this browser. Before making big changes, export a backup from [Settings](Settings). Importing one adds its contents to your current setup; it does not replace the catalogue.
+Feeds and settings are local to the browser. [Settings](Settings) can export a backup before a large edit. Importing a backup adds its contents to the current setup; it does not replace the catalogue.
 
 ---
 
-Current: **Welcome to Aeon** · Next: [Home](Home-Feed)
+Current: **Aeon guide** · Next: [Home](Home-Feed)

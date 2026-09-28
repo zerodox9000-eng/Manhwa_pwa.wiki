@@ -1,6 +1,6 @@
 # Title details
 
-Tap a cover to open its details. This is where you can read the description, check the tags and stats, and find links to read or look up the title elsewhere.
+The details page shows the description, tags, statistics, and available source links for a title.
 
 <img src="assets/title-details-iqoo-v4-grid.jpg" width="640" alt="Title details page">
 
@@ -16,15 +16,15 @@ Not every title has every field. If Aeon does not have a stat or link, it leaves
 
 ## Actions
 
-Use the buttons at the top or the three-dot menu to add the title to MY LIST, share it, or open its source links. Some titles also offer display options here.
+The top buttons and three-dot menu contain actions for MY LIST, sharing, source links, and available display options.
 
 ## Description and tags
 
-You can expand a long description to read the rest. Tags and links sit below it, so you do not have to hunt through the description for them.
+Long descriptions can be expanded. Tags and source links appear below the description.
 
-## Return to where you were
+## Back navigation
 
-Back takes you to the page you came from. If session restore is on, Aeon also tries to return you to the same feed and scroll position.
+Back returns to the page that opened the title. With session restore enabled, Aeon also restores the feed and scroll position when possible.
 
 ---
 

@@ -1,3 +1,3 @@
-# Welcome to Aeon
+# Aeon guide
 
 The [Aeon guide](Home) has moved to the wiki home page.

@@ -1,10 +1,10 @@
 # Sharing and backups
 
-Want to send someone a feed, or keep a copy of your setup? Aeon offers links for sharing and JSON files for backups.
+Titles and feeds can be shared by link. JSON exports cover larger feeds, segments, and the full local setup.
 
 ## Title links
 
-Send a title link to open its details page. The person opening it can add the title to their own MY LIST.
+A title link opens its details page. It does not add the title to MY LIST automatically.
 
 ## Feed links
 
@@ -12,19 +12,19 @@ A feed link opens a preview. Saving it adds a new feed to the appropriate librar
 
 ## JSON exports
 
-Export JSON if a feed is too large for a convenient link, or if you want a file to keep. Exporting a segment includes its feeds and which library they belong to. A full backup includes feeds, segments, their order, Home visibility, settings, and the titles in MY LIST.
+JSON works for a large feed or a saved copy. A segment export includes its feeds and their library. A full backup includes feeds, segments, order, Home visibility, settings, and MY LIST membership.
 
-A backup does not include the catalogue data. Aeon gets that separately.
+Backups do not include catalogue data.
 
 ## Import behavior
 
-Aeon shows you what an import contains before you apply it. Importing adds copies with new local IDs, leaving your existing feeds and segments in place.
+Import shows a preview before applying changes. It adds copies with new local IDs, leaving existing feeds and segments in place.
 
 If a backed-up MY LIST feed refers to a title missing from the current catalogue, the ID stays in the feed. The cover will appear again if that title returns to the catalogue.
 
 ## Which format to use
 
-For a quick share, send a link. For a backup you can save and import later, use JSON.
+Links suit small, one-off shares. JSON is better for large items and copies kept for later import.
 
 ---
 
