@@ -2,7 +2,7 @@
 
 Settings contains appearance, catalogue refresh, session restore, and local-data controls.
 
-<img src="assets/settings.jpg" width="640" alt="Settings page">
+<img src="assets/settings-2026-09.jpg" width="640" alt="Settings page">
 
 ## Appearance
 
