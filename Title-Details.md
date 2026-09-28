@@ -1,10 +1,10 @@
 # Title details
 
-The details page brings together the information available for one title.
+Tap a cover to open its details. This is where you can read the description, check the tags and stats, and find links to read or look up the title elsewhere.
 
 <img src="assets/title-details-iqoo-v4-grid.jpg" width="640" alt="Title details page">
 
-## What you may see
+## What is on the page
 
 - cover, title, and creator credits
 - year, status, and chapter count
@@ -12,19 +12,19 @@ The details page brings together the information available for one title.
 - Fan Rank, popularity, favourites, score, or other available stats
 - links to MangaBaka, AniList, MangaUpdates, and other sources
 
-Records do not all contain the same fields. Missing statistics or links are left out rather than shown as empty boxes.
+Not every title has every field. If Aeon does not have a stat or link, it leaves it out.
 
 ## Actions
 
-Use the top actions or the three-dot menu to add the title to MY LIST, share it, open source links, and adjust the details view where available.
+Use the buttons at the top or the three-dot menu to add the title to MY LIST, share it, or open its source links. Some titles also offer display options here.
 
 ## Description and tags
 
-Long descriptions can be expanded. Tags and source links keep their own space and remain readable across phone and desktop layouts.
+You can expand a long description to read the rest. Tags and links sit below it, so you do not have to hunt through the description for them.
 
 ## Return to where you were
 
-Back returns to the page that opened the title. With session restore enabled, Home and feed positions are restored when possible.
+Back takes you to the page you came from. If session restore is on, Aeon also tries to return you to the same feed and scroll position.
 
 ---
 

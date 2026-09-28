@@ -1,31 +1,26 @@
 # Search
 
-Global Search looks through the title fields stored in the catalogue.
+Use Search when you know a title, part of one, or the name of its creator.
 
 <img src="assets/search.jpg" width="640" alt="Search with recently opened titles">
 
-## What it matches
+## What you can search for
 
-Search can match:
+Search checks display names, original names, romanized names, aliases, authors, and artists. You can type part of a title or put its words in a different order.
 
-- display, source, native, and romanized titles
-- stored aliases
-- author and artist names
-- complete words, fragments, and words entered in a different order
-
-Complete query words are checked before fuzzy matching. Results keep the app's relevance order and are limited to 120 titles.
+Aeon checks whole words first, then tries looser matches. It shows up to 120 results, ordered by relevance.
 
 ## Recently opened
 
-Recently Opened contains titles you actually opened from Search. It stores up to 99 titles, newest first. Selecting a title for MY LIST does not add it to this history.
+Recently Opened shows titles you opened from Search, newest first. It keeps up to 99. Adding a title to MY LIST without opening its details does not put it here.
 
-Use Clear to remove the recent history. Clearing the search field also clears the current results.
+Use Clear to erase that history. Clearing the search box only removes the current results.
 
 ## Select titles for MY LIST
 
-Long-press a cover to enter selection mode. Tap covers to select or clear them, then use the selection dock to choose a MY LIST destination. A valid long press prevents the browser's context menu from interrupting the selection.
+Long-press a cover to start selecting. Tap more covers to add or remove them from your selection, then choose a MY LIST feed from the bar at the bottom.
 
-Sensitive search options are described in [Sensitive Content](Sensitive-Content).
+By default, sensitive-content results are hidden. See [Sensitive content](Sensitive-Content) if you want to change that.
 
 ---
 

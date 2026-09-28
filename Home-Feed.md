@@ -1,36 +1,34 @@
 # Home
 
-Home is the main browsing screen. It shows the visible feeds in the order you set in [Feeds](Feeds).
+Home is where you browse your feeds. To change their order or hide one, go to [Feeds](Feeds).
 
 <img src="assets/home-iqoo-v4.jpg" width="640" alt="Home feed view">
 
 <img src="assets/feeds-discover-iqoo-v4.jpg" width="640" alt="Feeds view">
 
-## Move between feeds
+## Browse feeds
 
-On a phone, swipe across the feed area to move to the previous or next feed. Keep the gesture horizontal. Scroll up and down inside the current feed for its titles.
+On a phone, swipe sideways to switch feeds. Scroll up and down to browse titles in the current one. On a wider screen, use the previous and next buttons in the feed header.
 
-On a wide screen, use the previous and next controls in the feed header. The feed itself still scrolls vertically.
-
-The order is segment order first, then feed order inside each segment. A hidden segment stays available in Feeds but does not add its feeds to Home.
+Feeds follow the segment order you set in Feeds, then the order inside each segment. Hiding a segment removes it from Home, but you can still open it in Feeds.
 
 ## Home shortcuts
 
-- Double-tap Home in the main navigation to return to the first visible feed at the top.
-- Double-tap a logic-feed title to open that feed's settings.
-- Double-tap a feed header card to search within the current feed.
-- Tap a cover once to open its title details.
+- Double-tap Home in the bottom navigation to jump to the top of your first visible feed.
+- Double-tap a LIST feed's title to edit its rules.
+- Double-tap the rest of a feed's header to search within that feed.
+- Tap a cover to open its details.
 
-Custom feeds use the header shortcut for Search in feed and Add to feed. Rearranging a custom feed starts from its title-selection controls.
+On MY LIST feeds, the header also gives you an Add to feed option. Use the title-selection controls when you want to rearrange covers.
 
 ## Search inside a feed
 
-The feed search field only searches titles already in that feed. Clear the field to restore the full feed. Existing rank numbers stay tied to their original feed positions.
+This search only looks through the current feed. Clear it to see every title again. Rank numbers still refer to the title's place in the full feed.
 
 ## Returning to a feed
 
-When session restore is enabled, Aeon remembers the current feed, grid choice, and vertical position while you open a title and come back. A grid change can alter the row layout, so the app moves to the nearest safe position.
+If you enable session restore in [Settings](Settings), Aeon remembers your feed, grid choice, and scroll position when you open a title and return. Changing the grid can shift the rows, so it may return to a nearby spot instead of the exact same cover.
 
 ---
 
-Previous: [Start here](Home) · Current: **Home** · Next: [Feeds](Feeds)
+Previous: [Welcome to Aeon](Home) · Current: **Home** · Next: [Feeds](Feeds)

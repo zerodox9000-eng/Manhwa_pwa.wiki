@@ -1,27 +1,23 @@
-# Start here
+# Welcome to Aeon
 
-Aeon is a local-first catalogue and feed reader for manhwa, webtoons, and related titles. It keeps your feed setup in the browser and lets you browse the catalogue through lists, search, updates, and title details.
+Aeon helps you find manhwa and keep your own reading lists. You can browse ready-made feeds, search the catalogue, check recent updates, or build a feed around exactly what you want to read. Your feed setup stays in your browser.
 
-## The first load
+## Opening Aeon for the first time
 
-The first launch downloads the catalogue data needed by the app. Keep the page open while it checks the library version and prepares the local copy. Later launches can use that saved copy until you refresh it.
+The first visit takes a little longer because Aeon saves a copy of the catalogue on your device. Keep the page open until the loading screen finishes. After that, it can use the saved copy and check for newer data when you refresh.
 
 <img src="assets/first-load-loading.jpg" width="640" alt="Aeon loading screen">
 
-## A quick map
+## Where to start
 
-- Home is the reading view. Move between feeds and open titles from their covers.
-- Feeds is where you arrange LIST, MY LIST, and their segments.
-- Search finds titles, aliases, creators, and fragments.
-- Updates shows recent popularity milestones, status changes, and chapter increases.
-- Settings controls appearance, library refresh, backups, session restore, and optional sensitive content.
+Try [Home](Home-Feed) if you want to browse. Swipe between feeds and tap a cover to see a title's details. To change which feeds appear, open [Feeds](Feeds). You can also [search](Search) for a title or check [Updates](Updates) for recent chapter, status, and popularity changes.
 
-Start with [Home](Home-Feed), or go straight to [Feeds](Feeds) if you want to change the default layout.
+Want to keep a personal reading list? [MY LIST](My-List) is for titles you pick yourself. LIST feeds use rules instead, such as tags, year, and sort order.
 
-## Before you change anything
+## Save your setup
 
-Feed settings are saved locally. A backup from [Settings](Settings) gives you a way back before a large edit. Importing a backup merges it with the current setup. It does not replace the catalogue files.
+Your feeds and settings live in this browser. Before making big changes, export a backup from [Settings](Settings). Importing one adds its contents to your current setup; it does not replace the catalogue.
 
 ---
 
-Current: **Start here** · Next: [Home](Home-Feed)
+Current: **Welcome to Aeon** · Next: [Home](Home-Feed)

@@ -1,29 +1,30 @@
 # Fan Rank
 
-Fan Rank compares how many people favour a title with how many people have it in their AniList activity.
+Popularity tells you how many AniList users have a title on their lists. Fan Rank asks a different question: how often do those readers mark it as a favourite?
 
-## The signals
+## Reading the numbers
 
-- Popularity percentile shows how widely known a title is among the eligible AniList-mapped manhwa catalogue.
-- Fan Rank shows where its engagement result sits against that same catalogue.
-- A popular title can have a low Fan Rank, and a less popular title can have a high one.
-- Underrated score is Fan Rank minus popularity percentile where the metric applies. A positive result means engagement is stronger than reach would suggest.
+- Popularity percentile compares a title's reach with other eligible AniList-linked manhwa.
+- Fan Rank compares its favourite rate with that same group.
+- Underrated score subtracts popularity percentile from Fan Rank. A positive number means readers favour it more often than its reach alone might suggest.
 
-## The starting ratio
+That is why a widely read title can rank lower with fans than a smaller title.
 
-The raw ratio is:
+## Where Fan Rank starts
+
+The first step is a simple ratio:
 
 `Fan% = favourites / popularity * 100`
 
-For example, 820 favourites and 10,134 popularity gives a raw Fan% of about 8.1%.
+For example, 820 favourites among 10,134 AniList users gives a raw Fan% of about 8.1%.
 
-The app then applies confidence handling and compares eligible titles as a percentile. The number shown in Aeon is therefore not a raw ratio and can change when the catalogue or AniList data changes.
+Aeon adjusts for confidence before comparing eligible titles as a percentile. The Fan Rank you see is not the raw 8.1%. It can change as AniList numbers and the catalogue change.
 
-Fan Rank is available only when the record has the statistics needed for it. Other sources use compatible metrics instead.
+You will only see Fan Rank where Aeon has the AniList numbers it needs. Other sources use different, available stats.
 
 ## Catalogue distributions
 
-These charts show the current catalogue's value bands. They are reference material, not fixed ratings. A library update can change the counts and shape.
+These charts show how values are spread across the catalogue. They are a snapshot, not permanent ratings. The bars can move after a library update.
 
 <img src="assets/popularity-distribution.svg" width="640" alt="Popularity distribution">
 

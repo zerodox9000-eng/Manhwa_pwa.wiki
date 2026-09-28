@@ -1,21 +1,21 @@
 # Sensitive content
 
-Sensitive content is optional. Leave both controls off to use the normal catalogue only.
+Aeon hides BL / GL and Smut / Erotica by default. You can opt into either group separately in [Settings](Settings).
 
-## The two controls
+## Choose what to include
 
-- Show BL / GL families includes Boys Love, Girls Love, Yaoi, Yuri, and related child tags.
-- Show Smut / Erotica includes adult-rated titles plus Smut, Erotica, and related child tags.
+- Show BL / GL families includes Boys Love, Girls Love, Yaoi, Yuri, and related tags.
+- Show Smut / Erotica includes adult-rated titles and related tags.
 
-Both controls start off.
+Both switches start off.
 
-## What a control changes
+## What changes when you turn one on
 
-When a family is off, its matching search results and built-in segment are unavailable. Turning it on makes that family available in Search and Feeds. It does not force the segment onto Home.
+The matching titles become available in Search, and their built-in segment appears in Feeds. That segment will not automatically show on Home.
 
-Use the eye control in Feeds to decide whether an enabled sensitive segment is visible on Home. The Settings toggle and Home visibility are separate choices.
+To put it on Home, use the eye control in Feeds. The Settings switch controls availability; the eye controls Home visibility.
 
-Turning a family off also closes its temporary preview and removes it from the normal feed sequence.
+Turn the switch off again to hide those search results and remove the segment from the normal feed sequence. Aeon also closes any temporary preview of that group.
 
 ---
 

@@ -1,6 +1,6 @@
 **Aeon**
 
-- [Start here](Home)
+- [Welcome to Aeon](Home)
 - [Home](Home-Feed)
 - [Feeds](Feeds)
 - [Logic feed settings](Logic-Feed-Settings)

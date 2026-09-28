@@ -1,33 +1,33 @@
 # Settings
 
-Settings controls the parts of Aeon that are shared across pages.
+Settings is where you change the app's look, refresh its catalogue, and manage the data saved in your browser.
 
 <img src="assets/settings.jpg" width="640" alt="Settings page">
 
 ## Appearance
 
-Choose the accent color used for active navigation, selected controls, and other highlights. The page and title surfaces keep the app's glass style while the accent changes.
+Pick an accent color for selected buttons, navigation, and highlights. The rest of the layout stays the same.
 
 ## Library
 
-Refresh checks the published catalogue version. If nothing changed, the saved library stays in place. If there is an update, Aeon downloads the required data and saves it locally.
+Tap Refresh to check for new catalogue data. If you already have the latest version, Aeon keeps your saved copy. If a new one is available, it saves the updated data on your device.
 
 ## Session
 
-Restore last session controls whether the app reopens the previous route, feed, grid state, and position when possible. Turn it off when each launch should start from the normal default.
+Turn on Restore last session if you want Aeon to reopen where you left off, including the feed, grid, and scroll position when it can. Turn it off to start from the usual opening page each time.
 
 ## Sensitive content
 
-Show BL / GL families and Show Smut / Erotica control which sensitive search results and built-in segments are available. Both start off. See [Sensitive Content](Sensitive-Content).
+The BL / GL and Smut / Erotica switches control which sensitive results you can find in Search and Feeds. Both start off. [Sensitive content](Sensitive-Content) explains how these switches relate to Home visibility.
 
 ## Backups and reset
 
-- Export JSON backup saves feeds, segments, MY LIST membership, order, visibility, settings, and related local configuration.
-- Import JSON previews a merge before applying it.
-- Reset current profile removes the current profile's local feeds and settings.
-- Reset entire app removes all local app data.
+- Export JSON backup saves your feeds, MY LIST titles, segments, order, visibility, and settings.
+- Import JSON shows a preview before adding the backup to your current setup.
+- Reset current profile removes that profile's feeds and settings from this device.
+- Reset entire app removes all Aeon data saved on this device.
 
-The catalogue files are not part of a backup. Export one before making a large feed change.
+The catalogue itself is not in the backup. Export your setup before a big change or before clearing browser data.
 
 ---
 

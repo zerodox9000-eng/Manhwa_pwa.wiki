@@ -1,37 +1,37 @@
 # Logic feed settings
 
-Logic feeds calculate their members from the catalogue. The saved rules decide which titles appear and how they are ordered.
+LIST feeds build themselves from rules you save. Change the rules and Aeon picks matching titles from the current catalogue.
 
-## Display options
+## How the feed looks
 
-- Name and description identify the feed.
-- Grid controls the number of covers in a row. Phone and desktop choices are kept separately where the feed supports both.
-- Show rank adds the feed position to each cover.
-- Show cover stats adds the selected stat strip to covers. You can choose up to three metrics.
+- Give the feed a name and description so you can find it later.
+- Choose how many covers fit in a row. Some feeds let you set this separately for phone and desktop.
+- Turn on Show rank to put the feed position on each cover.
+- Turn on Show cover stats to display up to three numbers on each cover.
 
-Turning cover stats off hides the strip. Re-enabling it restores the last selected metrics. If a saved metric does not fit the selected source, the editor uses a compatible metric such as Year instead of silently turning the feature off.
+If you hide cover stats, Aeon remembers the numbers you chose. When you turn them back on, those choices return. If a number is unavailable for the feed's source, the editor substitutes a compatible one such as Year.
 
 ## Sources
 
-The source choices are independent:
+Pick which catalogue sources to include. The choices are independent:
 
-- AniList titles use AniList-linked records.
-- Non-AniList titles use the MangaBaka catalogue outside AniList.
-- OEL titles use records marked as OEL in the catalogue.
+- AniList includes records linked to AniList.
+- Non-AniList includes MangaBaka records without that link.
+- OEL includes records marked as original English-language titles.
 
-Changing source removes filters that only make sense for AniList and keeps compatible settings. It should not reset unrelated display choices.
+If you change sources, filters that only work with AniList go away. Display choices that still apply stay put.
 
 ## Add sorting
 
-Add sorting lists titles by MangaBaka ID, newest first. It is available for AniList, Non-AniList, and OEL feeds.
+Add sorting uses MangaBaka IDs to put newer listings first. It works with AniList, Non-AniList, and OEL feeds.
 
-Every Add feed requires a real exported cover and at least one detail tag. The shipped sensitive-tag exclusions still apply. Non-AniList candidates also need a MangaUpdates source. OEL candidates are identified by their OEL catalogue type and do not need a MangaUpdates link.
+Titles in an Add feed need a real cover and at least one detail tag. The built-in sensitive-content exclusions still apply. Non-AniList titles also need a MangaUpdates source. OEL titles do not need that link; their catalogue type identifies them.
 
-Anime-Planet and other real proxy covers count as real covers. A MangaBaka missing-cover record does not.
+A real cover served through Anime-Planet or another proxy counts. A MangaBaka missing-cover placeholder does not.
 
 ## Filters
 
-Use the visible presets for common ranges, or open Advanced for exact values. Available filters depend on the selected source and can include:
+Try a preset first. Open Advanced if you need an exact range. Depending on the source, you can filter by:
 
 - status, year, and chapter ranges
 - confirmed release and completion periods
@@ -39,15 +39,15 @@ Use the visible presets for common ranges, or open Advanced for exact values. Av
 - tags, genres, themes, and content ratings
 - official English link availability
 
-Estimated dates do not satisfy confirmed-date filters. Multiple ranges for one metric are alternatives. Different metrics apply together.
+Confirmed-date filters ignore estimated dates. If you add two ranges for the same metric, a title can match either one. Filters for different metrics all apply.
 
 ## Sorting
 
-Add sort fields in priority order. The first field breaks the largest number of ties, then the next field is used. Direction is high-to-low or low-to-high, except Add sorting, which uses newest or oldest wording.
+Put your most important sort field first. Aeon uses the next field to break ties, then the next. Most fields let you choose high-to-low or low-to-high. Add sorting calls those choices newest and oldest.
 
-## Save safely
+## Save or cancel
 
-Save applies the draft. Cancel keeps the previous saved rules. For a large feed change, export a backup first from [Settings](Settings).
+Save applies your changes. Cancel leaves the feed as it was. If you are about to rework several feeds, make a backup in [Settings](Settings) first.
 
 ---
 

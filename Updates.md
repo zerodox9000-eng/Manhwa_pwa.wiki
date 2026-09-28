@@ -1,30 +1,30 @@
 # Updates
 
-Updates is a separate page for recent changes in the catalogue. It has one active view at a time.
+Updates helps you spot what changed recently. Switch between popularity, status, and chapters at the top of the page.
 
 ## Popularity
 
-Shows the first upward milestone a title reached during the latest rolling year. It uses the same normal discovery pool as the built-in feeds and does not show duplicate re-entries or falls.
+See the first new popularity milestone a title reached in the past year. This view uses the normal discovery pool from the built-in feeds. It does not list drops or show the same milestone twice.
 
 <img src="assets/updates-popularity.jpg" width="640" alt="Popularity updates">
 
 ## Status
 
-Shows known changes between Releasing, Hiatus, and Completed during the latest rolling three months. A change is shown only when both the old and new status are known.
+See titles that moved between Releasing, Hiatus, and Completed in the past three months. Aeon only shows a change when it knows both the old and new status.
 
 <img src="assets/updates-status.jpg" width="640" alt="Status updates">
 
 ## Chapters
 
-Shows observed chapter-count increases from the latest rolling seven days.
+See chapter-count increases recorded in the past seven days.
 
 <img src="assets/updates-chapters.jpg" width="640" alt="Chapter updates">
 
 ## Actions
 
-Tap a title to open details. Back returns to the same Updates view, search, result count, and position when session state is available. Double-tap the Updates header to search within Updates. Long-press a title to use the normal Add to MY LIST flow.
+Tap a title for its details. Double-tap the Updates header to search this page, or long-press a title to add it to MY LIST. If session restore is available, Back takes you to the same view, search, result count, and scroll position.
 
-Updates reads a compact precomputed payload. It does not scan the whole catalogue history on the phone.
+The app loads a small prepared Updates file. Your phone does not have to scan the entire catalogue history to build this page.
 
 ---
 

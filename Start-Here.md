@@ -1,3 +1,3 @@
-# Start here
+# Welcome to Aeon
 
-The wiki landing page is now [Start here](Home). Use that page when you open the wiki from the repository.
+The [Aeon guide](Home) has moved to the wiki home page.

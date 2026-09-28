@@ -1,41 +1,30 @@
 # Feeds
 
-Feeds is the place to manage what appears on Home. It has two separate libraries.
+Use Feeds to decide what shows up on Home. There are two sides to it: LIST and MY LIST.
 
 <img src="assets/feeds-discover.jpg" width="640" alt="Feeds page">
 
-## LIST and MY LIST
-
-- LIST contains logic feeds. Their members are calculated from saved rules and the current catalogue.
-- MY LIST contains custom feeds. You choose their members, and they stay there until you add or remove titles.
-
-The two libraries have their own segments and an UNSEGMENTED section. A new feed goes into UNSEGMENTED in the library currently selected.
+LIST feeds choose titles for you using saved rules and the current catalogue. MY LIST feeds contain titles you add yourself. Each side has its own segments and an UNSEGMENTED section. New feeds start in UNSEGMENTED on the side you have open.
 
 ## Segments
 
-A segment is a named group of feeds. It is not a second level of folders.
+A segment groups feeds under a name. Tap it to collapse or expand it. Its controls let you rename, move, export, or delete it. The eye control hides its feeds from Home without deleting them.
 
-- Tap a segment row to collapse or expand it.
-- Use the edit control to rename it.
-- Use the eye control to show or hide it on Home.
-- Drag it to change its Home order.
-- Export or delete it from the segment actions.
-
-Deleting a segment lets you keep its feeds in UNSEGMENTED or delete those feeds too. UNSEGMENTED cannot be deleted.
+If you delete a segment, you can move its feeds into UNSEGMENTED or delete the feeds too. UNSEGMENTED itself cannot be deleted.
 
 ## Feed actions
 
-Open a feed row to browse it. Use its actions to edit settings, share it, export it, move it, or delete it. LIST feeds stay in LIST. MY LIST feeds stay in MY LIST.
+Tap a feed row to browse it. The actions menu lets you edit, share, export, move, or delete it. A LIST feed stays on the LIST side, and a MY LIST feed stays on the MY LIST side.
 
-Edit mode exposes the controls for moving feeds and segments. Normal browsing keeps those controls out of the way.
+Switch to edit mode to rearrange feeds and segments.
 
 ## Home order
 
-The library order controls whether LIST or MY LIST appears first on Home. It does not merge the two libraries.
+You can put LIST or MY LIST first on Home. They remain separate libraries either way.
 
 ## Sharing
 
-A feed can be shared as a link or exported as JSON. Links are useful for small feeds. JSON is safer for large feeds and for keeping a local copy. See [Sharing and Backups](Sharing-and-Backups).
+Share a small feed with a link. For a large feed or a copy you want to keep, export a JSON file. [Sharing and backups](Sharing-and-Backups) explains what each option includes.
 
 ---
 
