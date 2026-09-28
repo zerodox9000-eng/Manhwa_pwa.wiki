@@ -6,7 +6,7 @@ Aeon is a local-first catalogue and feed reader for manhwa, webtoons, and relate
 
 The first launch downloads the catalogue data needed by the app. Keep the page open while it checks the library version and prepares the local copy. Later launches can use that saved copy until you refresh it.
 
-<img src="assets/first-load-user.jpg" width="640" alt="First library load screen">
+<img src="assets/first-load-loading.jpg" width="640" alt="Aeon loading screen">
 
 ## A quick map
 
