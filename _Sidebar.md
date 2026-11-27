@@ -1,6 +1,6 @@
-**Aeon**
+**Aeon V1 documentation**
 
-- [Aeon guide](Home)
+- [Aeon V1 guide](Home)
 - [Home](Home-Feed)
 - [Feeds](Feeds)
 - [Logic feed settings](Logic-Feed-Settings)

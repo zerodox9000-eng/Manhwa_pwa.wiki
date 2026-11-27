@@ -1,4 +1,6 @@
-# Aeon guide
+# Aeon V1 guide
+
+> This wiki documents Aeon V1. To use the current preview, [open Aeon V2](https://zerodox9000-eng.github.io/aeon-v2/). For V2 help, go to **Settings → Backup & Help → Learn metrics and data**.
 
 Aeon is a manhwa catalogue with built-in feeds, search, recent updates, and personal lists. Feeds and settings are saved in the browser.
 
